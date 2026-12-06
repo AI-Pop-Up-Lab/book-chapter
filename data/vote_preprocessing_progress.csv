@@ -1,0 +1,1776 @@
+preprocessing_row_id,cleaned_question_en,cleaned_answer_en,cleaned_exchange_en,preprocessing_review,preprocessing_review_reason,preprocessing_completed
+0,,,,True,Question not identified during extraction,True
+1,"So, I'm going to start by asking you if the preliminary elections were held today, how likely is it that you're going to vote? If you were to vote, which party would you choose?","Oh, yeah, ten. One out of ten. I would vote again. Yeah, D66.","Interviewer: So, I'm going to start by asking you if the preliminary elections were held today, how likely is it that you're going to vote?
+Respondent: Oh, yeah, ten.
+Respondent: One out of ten.
+Respondent: I would vote again.
+Interviewer: So, ten out of ten?
+Interviewer: Yes.
+Interviewer: If you were to vote, which party would you choose?
+Respondent: Yeah, D66.",False,,True
+2,"If there were today elections for the House of Representatives, how likely is it that you would vote?
+And if you would vote, for which party?","BVV.
+BVV, okay.","Interviewer: If there were today elections for the House of Representatives, how likely is it that you would vote?
+Interviewer: And if you would vote, for which party?
+Respondent: BVV.
+Respondent: BVV, okay.",False,,True
+3,"So I'm going to start by asking you again, if the elections were held today, which party would you vote for? Do we have a list of parties over here that you can also look through? Okay, so the same, the party you voted for last time?","Yeah, probably the same as last time, but I'm not sure. That was Partei Fodidieren.","Interviewer: So I'm going to start by asking you again, if the elections were held today, which party would you vote for?
+Interviewer: I'm not sure.
+Interviewer: Do we have a list of parties over here that you can also look through?
+Respondent: Yeah, probably the same as last time, but I'm not sure.
+Interviewer: Okay, so the same, the party you voted for last time?
+Respondent: That was Partei Fodidieren.",False,,True
+4,"If there were today general elections, how likely is it that you would vote? And if you would vote, which party would you vote for?",Probably for the Labour Party (PvdA) GroenLinks.,"Interviewer: If there were today general elections, how likely is it that you would vote?
+Interviewer: Large.
+Interviewer: And if you would vote, which party would you vote for?
+Respondent: Probably for the Labour Party (PvdA) GroenLinks.",False,,True
+5,"So if there were a parliamentary election today, how likely is it that you would vote?
+And if you would vote from this list of parties...
+Which party would you vote for?","I think 70-80%.
+Yeah, 21.","So if there were a parliamentary election today, how likely is it that you would vote?
+How likely do you mean to score it?
+What are the chances that you would want to vote?
+I think 70-80%.
+Okay, perfect.
+And if you would vote from this list of parties...
+Sorry, it's windy.
+Yeah, I know it all.
+Which party would you vote for?
+Yeah, 21.",False,,True
+6,"So I'm going to start by asking you if the preliminary elections were held today, how likely is it that you're going to vote?","I think 0% chance because I'm really not that deep into politics. Actually I don't even watch it or just even listen to it because Yeah, it's not my concern or something. You get what I mean? Just not interested in it. I know that it's important, but it just doesn't concern me, actually. Um, yeah, I just never—like when I grew up I never watched it, so I'm very much blank in all of it. I know a couple of, uh, names in the politics, but what they stand for, their principles, I don't really know, do not know, so I can't decide what I'm going to vote for. When I'm going to vote, eventually, I really want to know what everyone stands for. I think if the elections are today, I would vote blindly. I don't know what to vote for.","Interviewer: So I'm going to start by asking you if the preliminary elections were held today, how likely is it that you're going to vote?
+Respondent: I think 0% chance because I'm really not that deep into politics.
+Respondent: Actually I don't even watch it or just even listen to it because
+Respondent: Yeah, it's not my concern or something.
+Respondent: You get what I mean?
+Respondent: Just not interested in it.
+Respondent: I know that it's important, but it just doesn't concern me, actually.
+Respondent: Um, yeah, I just never—like when I grew up I never watched it, so I'm very much blank in all of it. I know a couple of, uh, names in the politics, but what they stand for, their principles, I don't really know, do not know, so
+Respondent: I can't decide what I'm going to vote for.
+Respondent: When I'm going to vote, eventually, I really want to know what everyone stands for.
+Respondent: I think if the elections are today, I would vote blindly.
+Respondent: I don't know what to vote for.",False,,True
+7,,,,True,Question not identified during extraction,True
+8,"So I'm going to start by asking you if the parliamentary elections were held today, how likely is it that you're going to vote? And if you were to vote, which party would you vote for?",D66.,"So I'm going to start by asking you if the parliamentary elections were held today, how likely is it that you're going to vote? 10 out of 10. And if you were to vote, which party would you vote for? D66.",False,,True
+9,"Okay, the first question is, if there were a second chamber election today, how big is the chance that you would vote, at all? And if you would vote, which party do you think you would vote for?","Yes. Yes, very large. Yes, seriously. Let's say 100%. 100%, okay, clear. I think on pro. Yes. Yes, I think, but that is there...","Okay, the first question is, if there were a second chamber election today, how big is the chance that you would vote, at all?
+Yes.
+Yes, very large.
+Yes, seriously.
+Let's say 100%.
+100%, okay, clear.
+And if you would vote, which party do you think you would vote for?
+I think on pro.
+Yes.
+Yes, I think, but that is there...",False,,True
+10,"So if there were parliamentary elections today, what are the chances that you would vote? And if we look at the list of parties over there, and if you could vote today, which party would you vote for?","It would be probably nine. If there was an accident and I couldn't physically go, then I wouldn't vote because you cannot. But I think in general I will vote every time. I would probably vote by AIN. I don't know if it's feasible for them to be in the party, but I think it's important that they do get votes still. I think it's good to have a leftist critical voice that's not completely under the persuasion of capitalism today.","Interviewer: So if there were parliamentary elections today, what are the chances that you would vote?
+Respondent: It would be probably nine.
+Respondent: If there was an accident and I couldn't physically go, then I wouldn't vote because you cannot.
+Respondent: But I think in general I will vote every time.
+Interviewer: And if we look at the list of parties over there, and if you could vote today, which party would you vote for?
+Respondent: I would probably vote by AIN.
+Respondent: I don't know if it's feasible for them to be in the party, but I think it's important that they do get votes still.
+Respondent: I think it's good to have a leftist critical voice that's not completely under the persuasion of capitalism today.",False,,True
+11,"So I'm going to start by asking you if the elections were held today, how likely is it that you're going to vote? And if you were to vote, who would you vote for?","I would go, so 100%. The same party that I did.","So I'm going to start by asking you if the elections were held today, how likely is it that you're going to vote? I would go, so 100%. And if you were to vote, who would you vote for? The same party that I did.",False,,True
+12,"If there were a parliamentary election today, what are the chances that you would vote? And if you were to vote, which of these parties would you vote for?","From zero to ten or... Let's say that, yeah. I don't know. Because I haven't read about them.","Interviewer: If there were a parliamentary election today, what are the chances that you would vote?
+Respondent: From zero to ten or... Let's say that, yeah.
+Interviewer: Eight.
+Interviewer: Eight, okay.
+Interviewer: And if you were to vote, which of these parties would you vote for?
+Respondent: I don't know.
+Respondent: Because I haven't read about them.",False,,True
+13,"If there were today Tweede Kamer elections, would you then big behind you the chance that you... Oeh, I would vote.",,"If there were today Tweede Kamer elections, would you then big behind you the chance that you... Oeh, I would vote.
+Yes, I would definitely vote then... Yes, okay.",False,,True
+14,"So if there were a parliamentary election today, how likely is it that you would vote?
+If you would vote, which party would you choose?","100%.
+D66.","So if there were a parliamentary election today, how likely is it that you would vote?
+100%.
+If you would vote, which party would you choose?
+D66.",False,,True
+15,"So, if there were a parliamentary election today, what are the chances that you would vote? And from this list of parties over here, which one of them do you feel like you would vote for?","I would vote, yeah, definitely, 100%. D66 or GroenLinks.","Interviewer: So, if there were a parliamentary election today, what are the chances that you would vote?
+Respondent: I would vote, yeah, definitely, 100%.
+Interviewer: Okay.
+Interviewer: And from this list of parties over here, which one of them do you feel like you would vote for?
+Respondent: D66 or GroenLinks.",False,,True
+16,"So I'm going to start by asking you, if the elections were held today, how likely would it be to vote? How likely would you vote? And which party would you vote for?","Yeah, I would say 100% I would vote. Yeah? Of course. Yeah.","So I'm going to start by asking you, if the elections were held today, how likely would it be to vote? How likely would you vote? Yeah, I would say 100% I would vote. Yeah? Of course. And which party would you vote for? Also, Fifi Day. Fifi Day? Yeah.",False,,True
+17,"If there was a parliamentary election today, how likely is it that you would vote? Do you know which party you would choose? Do you feel that any party represents your views well?","I would vote, probably. But also my opinion would mostly be influenced by my friend's opinion because I'm not very into knowing politics.","If there was a parliamentary election today, how likely is it that you would vote?
+I would vote, probably.
+But also my opinion would mostly be influenced by my friend's opinion because I'm not very into knowing politics.
+Do you know which party you would choose?
+No.
+Do you feel that any party represents your views well?
+Again, I don't think that I'm a very good candidate for your interview.
+No, that's right.
+No, no, no.
+You are.
+You don't know.
+Okay.",False,,True
+18,"So I'm going to start by asking if the elections were held today, how likely is it that you're going to vote?
+Uh, like this, out of 10?
+Like 6?
+If you were to vote, which party would you vote for?
+Are there any other parties that we're considering?","Okay, something like that.
+Uh, yeah, 21.
+Yeah, 21.
+Yeah, there was another one, but it wasn't on the...","So I'm going to start by asking if the elections were held today, how likely is it that you're going to vote?
+Uh, like this, out of 10?
+Like 6?
+Okay, something like that.
+If you were to vote, which party would you vote for?
+Uh, yeah, 21.
+I'm sorry, which one?
+Yeah, 21.
+Are there any other parties that we're considering?
+Yeah, there was another one, but it wasn't on the...",False,,True
+19,"Okay, so if there was a parliamentary election today, how likely is it that you would vote? If you would vote, which party would you choose?","I would vote 100%. I don't really know, but I would do my research and probably something like the Pirate Party or something like that.","Okay, so if there was a parliamentary election today, how likely is it that you would vote?
+I would vote 100%.
+Okay.
+If you would vote, which party would you choose?
+I think...
+I don't really know, but I would do my research and probably something like the Pirate Party or something like that.",False,,True
+20,"You already told that you have voted for D66, but for the interview I still ask you, if there were today’s Tweede Kamer elections, which party would you vote for? Are you also sure that you would even vote at all?","D66.
+Yes.","Interviewer: You already told that you have voted for D66, but for the interview I still ask you, if there were today’s Tweede Kamer elections, which party would you vote for?
+Respondent: D66.
+Interviewer: Are you also sure that you would even vote at all?
+Respondent: Yes.",False,,True
+21,"So I'm going to start by asking you if the elections were held today, how likely is it that you're going to vote?
+If you were to vote, which party would you vote for?","Well, I already got that question, like, I think around a 7, 8, somewhere there.
+But, you know, not a full 10 at least.
+I'm not sure yet.
+I did check it out before I voted for the social party.
+Also a little bit of nostalgic and loyalty, I guess.
+But for now, I really wouldn't know.","Interviewer: So I'm going to start by asking you if the elections were held today, how likely is it that you're going to vote?
+Respondent: Well, I already got that question, like, I think around a 7, 8, somewhere there.
+Respondent: But, you know, not a full 10 at least.
+Interviewer: If you were to vote, which party would you vote for?
+Respondent: I'm not sure yet.
+Respondent: I did check it out before I voted for the social party.
+Respondent: Also a little bit of nostalgic and loyalty, I guess.
+Respondent: But for now, I really wouldn't know.",False,,True
+22,"So I'm going to start by asking you if the parliamentary elections were held today, how likely is it that you're going to vote? And if you were to vote, which party would you vote?","I think I would, if I'm able to, I would vote. So unless I'm like physically ill or outside of the country and I wouldn't be able to find any alternative ways of getting my vote in anyway, I would vote. Yes. I think it would be between PRO, so Progressive Nederland, or BAE.","Interviewer: So I'm going to start by asking you if the parliamentary elections were held today, how likely is it that you're going to vote?
+Respondent: I think I would, if I'm able to, I would vote.
+Respondent: So unless I'm like physically ill or outside of the country and I wouldn't be able to find any alternative ways of getting my vote in anyway, I would vote.
+Interviewer: And if you were to vote, which party would you vote?
+Interviewer: We have a short list over here.
+Respondent: Yes.
+Respondent: I think it would be between PRO, so Progressive Nederland, or BAE.",False,,True
+23,"So, first question is, if there was a parliamentary election today, how likely is it that you would vote? Do you think you have a party in mind that would be likely to get your vote?","Nine. I've chosen a nine in the survey. I try to keep up with politics and I like to think of myself as quite a progressive person. So, yeah, I think it would be very likely for me to vote. I think I'll vote for Hunling's PvdA, or it's not called Pro, but only because I fear that if I vote for smaller fringe parties, like really leftist parties, that they wouldn't even get a seat. So yeah, that's why I vote.","So, first question is, if there was a parliamentary election today, how likely is it that you would vote?
+Nine.
+I've chosen a nine in the survey.
+I try to keep up with politics and I like to think of myself as quite a progressive person.
+So, yeah, I think it would be very likely for me to vote.
+Do you think you have a party in mind that would be likely to get your vote?
+I think I'll vote for Hunling's PvdA, or it's not called Pro, but only because I fear that if I vote for smaller fringe parties, like really leftist parties, that they wouldn't even get a seat.
+So yeah, that's why I vote.",False,,True
+24,"If there were a parliamentary election today, what are the chances that you would vote? And looking at this list of parties, which one do you think you would vote for?",GroenLinks-PGN.,"Interviewer: If there were a parliamentary election today, what are the chances that you would vote?
+Respondent: Very high.
+Interviewer: Very high, okay.
+Interviewer: And looking at this list of parties, which one do you think you would vote for?
+Respondent: GroenLinks-PGN.",False,,True
+25,"If there were today general elections for the House of Representatives, how big is the chance that you would vote? And if you would vote, which party would you vote for? From this list or another?","100% Oh, left PvdA.","Interviewer: If there were today general elections for the House of Representatives, how big is the chance that you would vote?
+Interviewer: 100%
+Interviewer: And if you would vote, which party would you vote for?
+Interviewer: From this list or another?
+Respondent: Oh, left PvdA.",False,,True
+26,"So, if there was a parliamentary election today, what party would you vote for? What are the chances that you would vote?",I don't know.,"Interviewer: So, if there was a parliamentary election today, what party would you vote for?
+Respondent: I don't know.
+Interviewer: You don't know?
+Interviewer: Okay.
+Interviewer: What are the chances that you would vote?
+Respondent: Eight percent.
+Interviewer: Eight percent, okay.",False,,True
+27,"So I'm going to start by asking you if the elections were held today, how likely is it that you're going to vote?
+And if you were to vote, which party would you vote for?
+Are there any other parties you're considering?","100%.
+First it was D66 and now it's Volt because there are the most items for me, the most important things I find by Volt.
+PvdA.
+and GroenLinks.
+But now they have a new name.
+I don't know exactly what it became.
+I don't know the name.
+Progressive?
+Yeah, progressive, yeah, Netherlands.","So I'm going to start by asking you if the elections were held today, how likely is it that you're going to vote?
+100%.
+Okay.
+And if you were to vote, which party would you vote for?
+We have a list over here so you can vote.
+Vote.
+Vote.
+Okay.
+... (other interview content) ...
+Are there any other parties you're considering?
+Maybe...
+PvdA.
+and GroenLinks.
+But now they have a new name.
+I don't know exactly what it became.
+I don't know the name.
+Progressive?
+Yeah, progressive, yeah, Netherlands.
+First it was D66 and now it's Volt because there are the most items for me the most important things I find by Volt.",False,,True
+28,"So if there would be a parliamentary election today, how likely is it that you would vote? So how likely is it that you would vote? And which party would you vote for?","Yeah, I've done that on the... It's very likely. That would be GroenLinks PvdA.","So if there would be a parliamentary election today, how likely is it that you would vote?
+Yeah, I've done that on the...
+So how likely is it that you would vote?
+It's very likely.
+And which party would you vote for?
+That would be GroenLinks PvdA.",False,,True
+29,"If there were a parliamentary election today, what are the chances that you would vote? From this list of parties, right? Like it's this one. Yes. Okay. So if you didn't vote for the BBD, what other parties would you consider? So you mentioned the BBB already, but are there any other things that you would consider voting for?","I'm going to vote and I will vote the Feifei Day. The Feifei Day. Then I will vote, let's say they are. They have also a good program for the agriculture.","Interviewer: If there were a parliamentary election today, what are the chances that you would vote?
+Respondent: What kind of vote I will do?
+Interviewer: No, just for you to show up and do the voting.
+Respondent: I'm going to vote and I will vote the Feifei Day.
+Interviewer: The Feifei Day.
+Interviewer: From this list of parties, right?
+Interviewer: Like it's this one.
+Interviewer: Yes.
+Interviewer: Okay.
+Interviewer: So if you didn't vote for the BBD, what other parties would you consider?
+Interviewer: So you mentioned the BBB already, but are there any other things that you would consider voting for?
+Respondent: Then I will vote, let's say they are.
+Respondent: They have also a good program for the agriculture.",True,"Uncertainty about the party name ""Feifei Day"" – it may be a mis‑transcription of a Dutch party name, but the intended name is not unambiguously identifiable.",True
+30,"First I want to ask, if there were today the parliamentary elections, how big is the chance status O votes?
+And if you would vote, for which party?
+On Pro.",100%.,"Interviewer: First I want to ask, if there were today the parliamentary elections, how big is the chance status O votes?
+Respondent: 100%.
+Interviewer: And if you would vote, for which party?
+Interviewer: On Pro.",False,,True
+31,,,,True,Question not identified during extraction,True
+32,,,,True,Question not identified during extraction,True
+33,"So, if there were a parliamentary election today, what are the chances that you would vote? I'll pass you this list of parties. Which party do you think you would vote for?","100%. I would always vote. I usually vote for D66, but I'm a bit disappointed in their program they're having right now with the VVD and with CDA. So I think I would consider for Lynx Progressive Netherlands.","Interviewer: So, if there were a parliamentary election today, what are the chances that you would vote?
+Respondent: 100%.
+Respondent: I would always vote.
+Interviewer: Okay.
+Interviewer: I'll pass you this list of parties.
+Interviewer: Which party do you think you would vote for?
+Respondent: I usually vote for D66, but I'm a bit disappointed in their program they're having right now with the VVD and with CDA.
+Respondent: So I think I would consider for Lynx Progressive Netherlands.",False,,True
+34,"If there were a parliamentary elections today, how likely is it that you would vote? Which party would you vote for?",Syria.,"If there were a parliamentary elections today, how likely is it that you would vote?
+Which party would you vote for?
+Syria.",False,,True
+35,"So I'm going to start by asking you if the parliamentary elections were held today, how likely is it that you're going to vote? And if you were to vote, which party would you vote for?","100%.
+And they suggest that I would vote for.","So I'm going to start by asking you if the parliamentary elections were held today, how likely is it that you're going to vote?
+100%.
+And if you were to vote, which party would you vote for?
+We have a list of parties over here.
+And they suggest that I would vote for.",False,,True
+36,"I'm going to start by asking you if the parliamentary elections were held today, how likely is it that you're going to vote? And if you were to vote, which party would you choose for?","Yeah, 100%. The GroenLinks Partij van de Arbeid.","I'm going to start by asking you if the parliamentary elections were held today, how likely is it that you're going to vote?
+Yeah, 100%.
+And if you were to vote, which party would you choose for?
+The GroenLinks Partij van de Arbeid.",True,Uncertain party name combination; respondent mentions both GroenLinks and Partij van de Arbeid.,True
+37,,,,True,Question not identified during extraction,True
+38,"So if there was an election being held today for the parliament, who would you vote for? Why and sort of what brings you to that decision?",Party for the Animals. Because it's a very left party and I believe those statements.,"Interviewer: So if there was an election being held today for the parliament, who would you vote for?
+Interviewer: Why and sort of what brings you to that decision?
+Respondent: Party for the Animals.
+Interviewer: Yeah, for the animals.
+Interviewer: Yes.
+Respondent: Because it's a very left party and I believe those statements.",False,,True
+39,"So I'm going to start by asking you if the elections were held today, how likely is it that you're going to vote? And if you were to vote, which party would you vote for?","Very likely, I think maybe under some circumstances that I wouldn't be able to vote, I wouldn't, but in principle I would just go and vote. Probably... but I would also do a little bit more research, probably.","Interviewer: So I'm going to start by asking you if the elections were held today, how likely is it that you're going to vote?
+Respondent: Very likely, I think maybe under some circumstances that I wouldn't be able to vote, I wouldn't, but in principle I would just go and vote.
+Interviewer: And if you were to vote, which party would you vote for?
+Interviewer: We have a list of parties over here.
+Respondent: Probably... but I would also do a little bit more research, probably.",False,,True
+40,"If the parliamentary elections were held today, how likely is it that you would vote? And if you would vote, which party would you vote for?","Yes, I have just it already, except for Volt probably or for Pro.","Interviewer: If the parliamentary elections were held today, how likely is it that you would vote?
+Interviewer: 100%.
+Interviewer: And if you would vote, which party would you vote for?
+Interviewer: Ik heb deze lees.
+Respondent: Ja, heb ik net het al, behalve op Volt waarschijnlijk of op Pro.",False,,True
+41,"So, if there were a parliamentary election today, what are the chances that you would vote? And from this list of parties, which party do you think you would vote for?","I'd just fill it in. GroenLinks, even at Pro.","Interviewer: So, if there were a parliamentary election today, what are the chances that you would vote?
+Respondent: I'd just fill it in.
+Interviewer: Yeah, it's useful for us to talk about it as well.
+Interviewer: A hundred percent.
+Interviewer: A hundred percent, okay.
+Interviewer: And from this list of parties, which party do you think you would vote for?
+Respondent: GroenLinks, even at Pro.",False,,True
+42,"I'm going to start by asking you if the parliamentary elections were held today, how likely is it that you're going to vote? 99% And if you were to vote, which party would you vote for? Are there any other parties you're considering?","I would vote for FVD. Yeah, yes. CDA.","I'm going to start by asking you if the parliamentary elections were held today, how likely is it that you're going to vote?
+99% And if you were to vote, which party would you vote for?
+Are there any other parties you're considering?
+I would vote for FVD.
+Yeah, yes.
+CDA.",False,,True
+43,"If the parliamentary elections were held today, how likely is it that you would vote? And if you would vote, which party would you vote for?","I would go vote, anyway. 100%? I think the same as last time, the SP.","Interviewer: If the parliamentary elections were held today, how likely is it that you would vote?
+Respondent: I would go vote, anyway.
+Respondent: 100%?
+Interviewer: Thanks?
+Interviewer: Okay.
+Interviewer: And if you would vote, which party would you vote for?
+Respondent: I think the same as last time, the SP.",False,,True
+44,"So I'm going to start by asking you if the parliamentary elections were held today, how likely is it that you're going to vote?
+Okay, and if you were to vote, which party would you vote for?","About a nine, I think.
+I have no idea.","Interviewer: So I'm going to start by asking you if the parliamentary elections were held today, how likely is it that you're going to vote?
+Respondent: About a nine, I think.
+Interviewer: Okay, and if you were to vote, which party would you vote for?
+Respondent: I have no idea.",False,,True
+45,"All right, so if there were a parliamentary election today, what are the chances that you would vote? Like if I found out today or… yeah, let's say there's a parliamentary election coming up very soon and you had to vote. Would you vote? Yeah, okay. What are the chances, if you could, like, let's say a percentage? Why would you not vote very soon? Okay, fair. I'll pass you this list of parties. From those parties, which of the ones do you think you would vote for? Okay, why would you vote for this party? What is the most important reason for you? Okay, and so do you feel like religion is also a big part of your values then? Okay. And so, how certain would you be in your choice of Christian Union? And what news did you see that would make you feel uncertain? In what way? Okay. In this list, are there any other parties that you would consider to vote for? Are there any others that are not there that you would vote for?","Yeah, sure. Oh, the percentage is maybe about 70%. Probably because of preparation time. Imagine if I found out today that I had to vote today; there might not be enough preparation time to do proper research or something. I guess… Christian Union. Probably because I'm Christian, so I don't think a lot about politics and stuff, so I just seek “Christian” in a name. I'll just assume that's a good option for me. Yeah, for sure. Well, given what the media feeds me, I'm not really sure. But my dad has a friend who is a member of the Christian Union, so I would vote for them because I trust my dad. I guess just the news talking about wars and that kind of stuff feels a bit lopsided, that they are picking a side of one country. I feel like there's never a good side of a war and history is basically the ones who won the war are seen as the good guys. I guess I'd… Wait, this list… let's see… No, not in this list, actually.","Interviewer: All right, so if there were a parliamentary election today, what are the chances that you would vote?
+Interviewer: Like if I found out today or… yeah, let's say there's a parliamentary election coming up very soon and you had to vote.
+Interviewer: Would you vote?
+Respondent: Yeah, sure.
+Interviewer: Yeah, okay.
+Interviewer: What are the chances, if you could, like, let's say a percentage?
+Respondent: Oh, the percentage is maybe about 70%.
+Interviewer: Okay.
+Interviewer: Why would you not vote very soon?
+Respondent: Probably because of preparation time.
+Respondent: Imagine if I found out today that I had to vote today, there might not be enough preparation time to do proper research or something.
+Interviewer: Okay, fair.
+Interviewer: I'll pass you this list of parties.
+Interviewer: From those parties, which of the ones do you think you would vote for?
+Respondent: I guess… Christian Union.
+Interviewer: Okay, why would you vote for this party?
+Interviewer: What is the most important reason for you?
+Respondent: Probably because I'm Christian, so I don't think a lot about politics and stuff, so I just seek “Christian” in a name. I'll just assume that's a good option for me.
+Interviewer: Okay, and so do you feel like religion is also a big part of your values then?
+Respondent: Yeah, for sure.
+Interviewer: Okay.
+Interviewer: And so, how certain would you be in your choice of Christian Union?
+Respondent: Well, given what the media feeds me, I'm not really sure.
+Respondent: But my dad has a friend who is a member of the Christian Union, so I would vote for them because I trust my dad.
+Interviewer: And what news did you see that would make you feel uncertain?
+Respondent: Well, I guess just the news talking about wars and that kind of stuff feels a bit lopsided.
+Interviewer: In what way?
+Respondent: That they are picking a side of one country. I feel like there's never a good side of a war and history is basically the ones who won the war are seen as the good guys.
+Interviewer: Okay.
+Interviewer: In this list, are there any other parties that you would consider to vote for?
+Respondent: I guess I'd… Wait, this list… let's see… No, not in this list, actually.
+Interviewer: Are there any others that are not there that you would vote for?
+Respondent: Yeah, I did vote for the Forum for Democracy.
+Respondent: Oh, it is in here.
+Respondent: I did vote for the Forum for Democracy once because I thought the way that Jerry spoke was pretty radical and something new that I hadn't heard before.
+Respondent: But now I feel like he has gone a bit off the rails with his statements.
+Interviewer: What was the radical thing that really struck you?
+Respondent: I guess just the way he spoke about the… let me see, it's been a while, so… that's completely fine.
+Respondent: Yeah, I guess he spoke about… he spoke against the extreme acceptance of the extremists of the LGBT side.
+Respondent: He had this poster of his party once, where there was someone in a leather furry outfit next to a child, and it said this should be normal, right? With a sarcastic tone, of course.
+Respondent: So I thought that was pretty radical and I resonated with that at the time.
+Respondent: Now I feel like the extreme acceptance has gone a bit less because right now it is more normalized.
+Respondent: So people are less shouting for attention in that department.
+Respondent: So that's why I wouldn't vote for it right now.
+Interviewer: So you feel that he's too extreme in his LGBT thing towards them, being against them?
+Respondent: Well, it's more like at that point it made sense, but right now I don't feel like it would make sense because the LGBT movement has become a lot more on a scale that I think is alright.
+Interviewer: From that list of parties, is there any that you would definitely not vote for?
+Respondent: I guess it was D66.
+Respondent: I think they are for abortion and that's just not something I am pro‑life.
+Interviewer: Okay, so that's why you wouldn't vote for them?
+Respondent: Yeah.
+Interviewer: Okay.
+Interviewer: Any other parties that you definitely wouldn't vote for?
+Respondent: I don't have enough research done to know if there are other parties that I would resonate with or not resonate with.
+Interviewer: And with D66, are there any other values they represent that really go against what you would want to vote for?
+Respondent: No, not really, actually. It's just that I'm not a fan of abortion.
+Respondent: Of course, a big polarity amongst left and right political statements, standpoints.
+Interviewer: And so also, what are some important issues for you?
+Interviewer: So we're touching on abortion now, that's a non‑negotiable for you. What else is there that's really important for you?
+Respondent: Let's see, I think… right now I'm not really busy with it but I think when the time comes the housing market is a big issue. The housing market, yeah, for what I'm aware of is that it's really a big competition to even just be applied for one. And what would success look like for you in terms of the housing issue?
+Respondent: I would be happy if I have an apartment. I'm not going to be picky on my first class.
+Interviewer: Do you feel like there's a party that handles this issue best?
+Respondent: I would choose to skip this question because I'm not aware enough of these parties.
+Interviewer: Okay.
+Interviewer: And do you feel like, so you mentioned housing, are there any other issues also that come to mind that you feel like maybe you experienced personally that would become important for you?
+Respondent: Well, I guess the gas prices right now. Not the gas prices for a house, but fuel. Because I own a car, so that's of course a big issue right now. But that's also like a war thing, so it's really hard to try to solve that. But that's an issue that I am currently experiencing. Yeah, I guess that's what I am experiencing right now. That is an issue for me.
+Interviewer: Okay.
+Interviewer: And where would you put yourself on a left‑to‑right scale?
+Respondent: I would say myself as middle‑right. Middle‑right, okay.
+Interviewer: So let's say from a scale of 0 to 10 where 10 is right and 0 is left.
+Respondent: Six and a half.
+Interviewer: Six and a half, towards right.
+Interviewer: Do you feel like that's always been the case for you or has it changed?
+Respondent: Well, yeah, like I said, when there was this big boom of the woke community, I had some negative personal experiences with it, and that made me a bit more on the extreme right side. But that was from a personal standpoint, and when I got past that point, I got more towards the middle as well.
+Interviewer: Okay.
+Interviewer: And when was that for you, like this time frame?
+Respondent: The time frame that it was more of a right extreme, I guess during the pandemic, I think.
+Interviewer: Okay.
+Interviewer: Do you feel like there was something that changed in your environment that made you kind of change your mind about it?
+Respondent: Yeah, most likely because, yeah, just the environment because the school I was going to was incredibly left. It was difficult for me to move around there. And right now I'm almost finishing a study, which was a completely different environment. So, yeah, the change from middle school to my studies.
+Interviewer: In what way is your environment different?
+Respondent: What do you study? I felt like the message was forced upon you, like the woke message of “be yourself” and that kind of stuff. I felt like, yeah, I'll tell a bit about my personal experience then where if you don't have any friends you would be accepted in a woke friend group but you won't be a bit manipulated into thinking a bit queer. And I had the feelings and thoughts that I was something that I actually didn't end up being.
+Interviewer: Okay.
+Interviewer: And if you had to say, like, something that really, like, what are the things that really shaped your views the most?
+Interviewer: So you've mentioned kind of your school environment a little. What other factors in your life really influence?
+Respondent: Other factors is religion, for sure. I see religion as like a guideline. Some see religion as their entire life. Everything is around that. I see it more as a guideline, like the 10 testaments and stuff. It's just a good thing to live by. So religion is for sure the biggest direction of my life.
+Interviewer: And do you feel like maybe your upbringing also plays a role?
+Respondent: Yeah, for sure. Is there something you want to know specifically about it?
+Interviewer: I just want to get an impression of your environment and maybe like what other factors like familial, maybe relations that might have also influenced your way of thinking.
+Respondent: Right. My upbringing was also really based on religion. I was raised as a Christian. And also when I got old enough to actually think about it myself, I also came to the conclusion that I'm Christian. So I guess my upbringing isn't really different in that kind of way. My parents aren't divorced or something like that, so I also don't experience something like fatherlessness or something.
+Interviewer: Okay, and now for some questions about media.
+Interviewer: If you flip over that page, there's a list of media sources. Where do you think you get most of your information about current events from?
+Respondent: Well, to be honest, I don't really watch the news. I watch just basically YouTube. And there's this guy you probably know, Moist Critical. What is his name? Moist Critical. Yeah. Penguin Zio, sorry. It's a pretty popular YouTuber. I don't know if you know him.
+Interviewer: I don't really watch YouTube myself.
+Respondent: Okay, that's fine. But anyways, he just talks about current events and stuff and his opinion about it and other people's opinions about it and he's most of the time pretty objective but also with a realistic view, so if some statements are completely out there he will say that it is unrealistic and stuff.
+Interviewer: And in terms of sources that you would trust, is this also a source that you would trust?
+Respondent: Yeah, I pretty much trust that guy. I mean, it's probably a social bubble thing in that I shape my own algorithm to trust him and stuff, but I do believe that he is a pretty trustworthy source.
+Interviewer: Are there any sources that you definitely wouldn't trust?
+Respondent: Probably just the entirety of TikTok. I don't have it, but from what I have heard it is full of fake influencers and fake news and that kind of stuff.
+Interviewer: Okay.
+Interviewer: And do you look at opinion polls before elections?
+Respondent: Well, they are hung up on my school, so I look at them there. I don't really search them up or something, but I do look at them and I… stand still by the facts and that kind of stuff. So I do think about it when it is presented to me, but I don't consciously search them up.
+Interviewer: Okay, that makes sense.
+Interviewer: I think that's it for the interview. Thank you so much for your time.",False,,True
+46,"So, the first question is, if there was a parliamentary election today, how likely is it that you would vote? Okay, and which party do you think you would vote for?","Well, 100%.","So, the first question is, if there was a parliamentary election today, how likely is it that you would vote?
+
+Well, 100%.
+
+Okay, and which party do you think you would vote for?
+
+D66.",False,,True
+47,,,,True,Question not identified during extraction,True
+48,"If there were a parliamentary election today, what party do you think you would vote for from this list of parties? Not in the past, but maybe like today?","I don't know.
+I just did not think of it.
+No, because...
+I cannot tell you.","Interviewer: If there were a parliamentary election today, what party do you think you would vote for from this list of parties?
+Respondent: I don't know.
+Respondent: I just did not think of it.
+Respondent: No, because...
+Respondent: I cannot tell you.
+Interviewer: Not in the past, but maybe like today?",False,,True
+49,"If there was a parliamentary election today, how likely is it that you would vote? And for which party do you think you would vote?","100%.
+Progressive, they call it.","Interviewer: If there was a parliamentary election today, how likely is it that you would vote?
+Respondent: 100%.
+Respondent: And for which party do you think you would vote?
+Respondent: Progressive, they call it.",False,,True
+50,"If there were general elections today, how likely is it that you would vote?
+And if you would vote, which party would you vote for?","100%.
+I know, the question has already been asked here.
+D666.
+D666.
+Nice.","Interviewer: If there were general elections today, how likely is it that you would vote?
+Respondent: 100%.
+Interviewer: And if you would vote, which party would you vote for?
+Respondent: I know, the question has already been asked here.
+Respondent: D666.
+Respondent: D666.
+Respondent: Nice.",False,,True
+51,"If there was a parliamentary election today, what are the chances that you would vote?
+In this list of parties over here, the other side actually, which party would you vote for?","100%.
+Party for Ndeira, this one.","If there was a parliamentary election today, what are the chances that you would vote?
+100%.
+In this list of parties over here, the other side actually, which party would you vote for?
+Party for Ndeira, this one.",False,,True
+52,"So firstly, I'd like to maybe begin by asking you if you had to vote, what party would you vote for and more importantly, why? Or what parties? And why's that?","In the list that I can vote on, Party for the Dealer, I think. I think there's very alarmingly little real serious talk about climate change. And with Party for the Animals, it's kind of one of their big themes.","So firstly, I'd like to maybe begin by asking you if you had to vote, what party would you vote for and more importantly, why? Or what parties? In the list that I can vote on, Party for the Dealer, I think. And why's that? I think there's very alarmingly little real serious talk about climate change. And with Party for the Animals, it's kind of one of their big themes.",False,,True
+53,,,,True,Question not identified during extraction,True
+54,,,,True,Question not identified during extraction,True
+55,"If there was a parliamentary election today how likely is it that you would vote?
+Okay, and if you would vote, which party would you choose?
+Here's like a list of parties.","100%
+Right now I would choose for Cummings‑Bevdia.","If there was a parliamentary election today how likely is it that you would vote?
+100%
+Okay, and if you would vote, which party would you choose?
+Here’s like a list of parties.
+Right now I would choose for Cummings‑Bevdia.",False,,True
+56,"If there were general elections tonight, which party would you vote for?",VVD.,"Interviewer: If there were general elections tonight, which party would you vote for?
+Respondent: VVD.",False,,True
+57,"Okay, if there was a parliamentary election today, how likely is it that you would vote? And if you would vote, which party would you vote for?","Yeah, I would for sure vote. Well, in the past, I've always voted for Homlings Pei Videa. Yeah, I'm guessing I would go for that again, but I would look into it a little bit more before the elections.","Okay, if there was a parliamentary election today, how likely is it that you would vote?
+Yeah, I would for sure vote.
+And if you would vote, which party would you vote for?
+Well, in the past, I've always voted for Homlings Pei Videa.
+Yeah, I'm guessing I would go for that again, but I would look into it a little bit more before the elections.",True,"Uncertain identification of the party name ""Homlings Pei Videa"".",True
+58,"So my first question is, if there was a parliamentary election today, how likely is it that you would vote? And if you would vote, which party would you choose for? Here’s a list.","10 on 10. It would be, the name has been changed, Progressive Nederland.","Interviewer: So my first question is, if there was a parliamentary election today, how likely is it that you would vote?
+Respondent: 10 on 10.
+Interviewer: And if you would vote, which party would you choose for?
+Interviewer: Here’s a list.
+Respondent: It would be, the name has been changed, Progressive Nederland.",False,,True
+59,,,,True,Question not identified during extraction,True
+60,"If there were second chamber elections today, which party would you vote for and why?","I think D66, because I in the past have voted for GroenLinks and I had there actually not much hope any more. I also think that they sometimes make proposals that I just don't find realistic. I have worked two years in education and I actually did, I aligned myself with both standpoints, among other things about education. Plus that they are indeed focused on the sustainability of society. But that they also sometimes have something like, yes, we must stay realistic. I also think the Netherlands is not bizar big and the fact that we are struggling with housing shortage and that kind of things I have something like, yes, let's solve the problems we are dealing with logically and indeed with everyone.","Interviewer: If there were second chamber elections today, which party would you vote for and why?
+Respondent: I think D66, because I in the past have voted for GroenLinks and I had there actually not much hope any more.
+Respondent: I also think that they sometimes make proposals that I just don't find realistic.
+Respondent: I have worked two years in education and I actually did, I aligned myself with both standpoints, among other things about education.
+Respondent: Plus that they are indeed focused on the sustainability of society.
+Respondent: But that they also sometimes have something like, yes, we must stay realistic.
+Respondent: I also think the Netherlands is not bizar big and the fact that we are struggling with housing shortage and that kind of things I have something like, yes, let's solve the problems we are dealing with logically and indeed with everyone.",False,,True
+61,"If there was a parliamentary election today, how likely is it that you would vote? And which party would you vote for?",I think I would vote. SP.,"Interviewer: If there was a parliamentary election today, how likely is it that you would vote?
+Respondent: I think I would vote.
+Interviewer: And which party would you vote for?
+Interviewer: Here’s a list.
+Respondent: SP.",False,,True
+62,"If you like the election today, how likely that you would vote and which party will you be voting for?",I would go and I will probably vote for VVD.,"If you like the election today, how likely that you would vote and which party will you be voting for?
+I would go and I will probably vote for VVD.",False,,True
+63,"Okay, so if there were parliamentary elections today, how big is the chance that you would vote?
+Ten, and which party then?","Ten.
+I think more to the right, so either JA21 or VVD, I think.","Okay, so if there were parliamentary elections today, how big is the chance that you would vote?
+Ten.
+Ten, and which party then?
+I think more to the right, so either JA21 or VVD, I think.",False,,True
+64,"So today, if you can vote in the election, how likely that you would vote? And then if you would vote, which party are you going to vote for?","What I filled in the survey was how likely I am. I think it was eight, and I would probably vote for","So today, if you can vote in the election, how likely that you would vote?
+And then if you would vote, which party are you going to vote for?
+What I filled in the survey was how likely I am.
+I think it was eight, and I would probably vote for",False,,True
+65,And which party?,"I have placed myself on the PvdD for the past few years. I also think about their sustainability perspectives. I also think their stubbornness and not throwing their principles aside. Like D66, that it does not do well for me. So I think that a bit. And of course also their whole perspective on animal welfare and group-ness.","And which party?
+I have placed myself on the PvdD for the past few years. I also think about their sustainability perspectives. I also think their stubbornness and not throwing their principles aside. Like D66, that it does not do well for me. So I think that a bit. And of course also their whole perspective on animal welfare and group-ness.",False,,True
+66,"If there was a parliamentary election today, how likely is it that you would vote? And if you would vote, which party would you choose here?",Extremely likely. Groot. I'm most certainly GroenLinks PvdA or Progressive Netherlands.,"Interviewer: If there was a parliamentary election today, how likely is it that you would vote?
+Respondent: Extremely likely.
+Interviewer: And if you would vote, which party would you choose here?
+Respondent: Groot.
+Respondent: I'm most certainly GroenLinks PvdA or Progressive Netherlands.",False,,True
+67,"If there were Tweede Kamer elections today, how likely is it that you would go vote? And if you would vote, for which party?","Oh yes, 100%. Socialist Party.","If there were Tweede Kamer elections today, how likely is it that you would go vote?
+Oh yes, 100%.
+And if you would vote, for which party?
+Socialist Party.",False,,True
+68,"Okay, if there was a parliamentary election today, how likely is it that you would vote?
+And if you would vote, which party would you choose?
+Here is a list.",100%,"Okay, if there was a parliamentary election today, how likely is it that you would vote?
+100%.
+And if you would vote, which party would you choose?
+Here is a list.",False,,True
+69,"If there were two parliamentary elections tonight, how likely is it that you would vote? And which party then?","Yes, I had ten gevilmd. Very likely D66.","Interviewer: If there were two parliamentary elections tonight, how likely is it that you would vote?
+Respondent: Yes, I had ten gevilmd.
+Interviewer: Ten, okay.
+Interviewer: So anyway.
+Interviewer: And which party then?
+Respondent: Very likely D66.",False,,True
+70,"The first thing we want to ask is if there is an election today, how likely is it for you to go voting? And then if you go to vote, which party are you going to vote for?","Well, how likely it is if you do it and scale from 1 to 10, it would now be 7. But I'm really doubting about it, so it's not so firm. So maybe it could be 5 or something, but 7 is at this moment. And which party is very difficult, but now I would say Partei for the Diary. But it's a little bit so complicated because the political landscape is really changing. But that would be my answer.","The first thing we want to ask is if there is an election today, how likely is it for you to go voting? And then if you go to vote, which party are you going to vote for? Well, how likely it is if you do it and scale from 1 to 10, it would now be 7. But I'm really doubting about it, so it's not so firm. So maybe it could be 5 or something, but 7 is at this moment. And which party is very difficult, but now I would say Partei for the Diary. But it's a little bit so complicated because the political landscape is really changing. But that would be my answer.",True,Uncertain party name 'Partei for the Diary' could not be confidently corrected.,True
+71,,,,True,Question not identified during extraction,True
+72,"If there was a parliamentary election today, how likely is it that you would vote? And which party would you choose here as a list?","Yeah, I would do that. I would vote CDA.","If there was a parliamentary election today, how likely is it that you would vote?
+Yeah, I would do that.
+And which party would you choose here as a list?
+I would vote CDA.",False,,True
+73,"If there were elections today, how likely is it for you to vote? And then if you would vote, which party would you choose?",I think they would vote for D66. And I think it would be highly likely I would vote in the elections.,"If there were elections today, how likely is it for you to vote?
+And then if you would vote, which party would you choose?
+I think they would vote for D66.
+And I think it would be highly likely I would vote in the elections.",False,,True
+74,"Okay, if there was a parliamentary election today, how likely is it that you would vote? And which party would you choose?",10 out of 10.,"Interviewer: Okay, if there was a parliamentary election today, how likely is it that you would vote?
+Respondent: 10 out of 10.
+Interviewer: And which party would you choose?",False,,True
+75,,,,True,Question not identified during extraction,True
+76,"So if there were elections today, how likely is that for you to vote? And if you vote, which party will you choose?","I would definitely vote like 10 out of 10. Which party? I don't know. I think that there would be some discussion work going on for multiple parties, but most likely Flomling, SPVD or VOLT, which is both what I've voted before and I'll still stand behind those points.","So if there were elections today, how likely is that for you to vote? And if you vote, which party will you choose? I would definitely vote like 10 out of 10. Which party? I don't know. I think that there would be some discussion work going on for multiple parties, but most likely Flomling, SPVD or VOLT, which is both what I've voted before and I'll still stand behind those points.",True,"Uncertain identification of the party names ""Flomling"" and ""SPVD""; they may be transcription errors for Dutch parties but cannot be confidently corrected.",True
+77,"So if there were election today, how likely for you to vote? And then if you vote, which party would you choose?","Yes, I would vote. Probably GroenLinks, Partij van Arbeid.","So if there were election today, how likely for you to vote? And then if you vote, which party would you choose? Yes, I would vote. Probably GroenLinks, Partij van Arbeid.",False,,True
+78,"If there were parliamentary elections held today, how likely is it that you would vote? If you would vote, do you have any party in mind that you would choose still? We have a party list as well. But you can also say you would not choose any if that's the case.",Not likely. I wouldn't. Right.,"Interviewer: If there were parliamentary elections held today, how likely is it that you would vote?
+Respondent: Not likely.
+Interviewer: If you would vote, do you have any party in mind that you would choose still?
+Interviewer: We have a party list as well.
+Interviewer: But you can also say you would not choose any if that's the case.
+Respondent: I wouldn't.
+Respondent: Right.",False,,True
+79,"So, if there were an election today, how likely will you participate to vote?
+And which party would you choose?
+Is there any other parties you're also considering?","Yeah, I will vote immediately.
+It's D66.
+Not at the moment.","So, if there were an election today, how likely will you participate to vote?
+Yeah, I will vote immediately.
+How many percent?
+Sorry?
+How many percent?
+Oh, 100.
+And which party would you choose?
+It's D66.
+Okay.
+May I ask why?
+Because they care about the schools and universities and whatsoever.
+And I have little kids, so I think it's important.
+Is there any other parties you're also considering?
+Not at the moment.",False,,True
+80,,,,True,Question not identified during extraction,True
+81,"So, if there will be an election today, how likely will you participate to vote? And which party would you choose?",A 10 as I entered there. I think the elections that were held last October... It's usually the same. But promises were made which nowadays nothing really comes of it. Or people twist their opinions suddenly. So I would likely vote again. See if someone else at the helm would actually change something. This time GroenLinks.,"Interviewer: So, if there will be an election today, how likely will you participate to vote?
+Respondent: A 10 as I entered there.
+Respondent: I think the elections that were held last October...
+Respondent: It's usually the same.
+Respondent: But promises were made which nowadays nothing really comes of it.
+Respondent: Or people twist their opinions suddenly.
+Respondent: So I would likely vote again.
+Respondent: See if someone else at the helm would actually change something.
+Interviewer: And which party would you choose?
+Respondent: This time GroenLinks.",False,,True
+82,"So, my first question would be if there's an election today for the House of Representatives, would you go vote? And if you would go vote, then who would you vote for?","I would vote the same. I've filled in. But I tell it again, okay, I will vote GroenLinks P van de A.","So, my first question would be if there's an election today for the House of Representatives, would you go vote? And if you would go vote, then who would you vote for? I would vote the same. I've filled in. But I tell it again, okay, I will vote GroenLinks P van de A.",False,,True
+83,"So if there was a parliamentary election today, how likely is it that you would go and vote?
+Who would you vote for?","100%.
+100%.","So if there was a parliamentary election today, how likely is it that you would go and vote?
+100%.
+100%.
+Why?
+Because I think it's important that you can vote, you have to vote.
+Who would you vote for?
+Which party would you vote for?",False,,True
+84,,,,True,Question not identified during extraction,True
+85,"Yeah, so my first question is, if there was an election for the Tweede Kamer today, who would you vote for and also why?","I would vote for the same party as I did the last time, so it would be Glienzboteven-Arbeit.
+It's like a mental pro nowadays.
+Because I think it should be a little bit more social, we should take a little bit more care about","Interviewer: Yeah, so my first question is, if there was an election for the Tweede Kamer today, who would you vote for and also why?
+Respondent: I would vote for the same party as I did the last time, so it would be Glienzboteven-Arbeit.
+Respondent: It's like a mental pro nowadays.
+Interviewer: And why is that?
+Respondent: Because I think it should be a little bit more social, we should take a little bit more care about",False,,True
+86,"So, if there was a parliamentary election held today, how likely is it that you would go and vote? And which party would you vote for?","100%.
+Something love.","So, if there was a parliamentary election held today, how likely is it that you would go and vote?
+That's the same question in the questionnaire.
+That's fine, but I will ask some additional ones as well.
+100%.
+And which party would you vote for?
+Something love.",False,,True
+87,,,,True,Question not identified during extraction,True
+88,,,,True,Question not identified during extraction,True
+89,"So my first question is, if there was an election today for the Tweede Kamer, would you go vote? And then who would you vote for? What other parties would you consider voting for?","Yes, absolutely. 21. PFF possibly. Recently I voted for the first time for the FEMETA and Jaine Twintig wasn't in that, so I chose PFF because their points come along together a bit.","Interviewer: So my first question is, if there was an election today for the Tweede Kamer, would you go vote?
+Respondent: Yes, absolutely.
+Interviewer: And then who would you vote for?
+Respondent: 21.
+Interviewer: What other parties would you consider voting for?
+Respondent: PFF possibly.
+Respondent: Recently I voted for the first time for the FEMETA and Jaine Twintig wasn't in that, so I chose PFF because their points come along together a bit.",True,"Uncertain identification of party names FEMETA, Jaine Twintig, PFF, and the meaning of ""21""; could not confidently standardise them.",True
+90,,,,True,Question not identified during extraction,True
+91,,,,True,Question not identified during extraction,True
+92,"So, if there was an election being held today for the Tweede Kamer, for the parliament, what party would you vote for and why?","Well, I usually do like these tests, like multiple tests, see which three or four parties align because some tests give other answers. But I usually just vote for KisteUni because those views align the most with my own about certain topics.","So, if there was an election being held today for the Tweede Kamer, for the parliament, what party would you vote for and why?
+Well, I usually do like these tests, like multiple tests, see which three or four parties align because some tests give other answers.
+But I usually just vote for KisteUni because those views align the most with my own about certain topics.",False,,True
+93,"If there was an election today for the Trader Kammer, what party would you vote for? Or what parties would you think about voting for? Art, would you vote at all?","Because, I mean, it's your right. You feel like you kind of have to. What I usually say is, well, at least if I vote, I get to whine about all the stuff they're doing wrong. And if I don't vote, then I don't get to whine about it. So, no, I always vote when I get the chance. Thing is, I'm not certain who I would vote for, because usually I just fill in one of those questionnaires and then they say, oh yeah. Like the Stemwijzer. Yeah, yeah, yeah. And they just say like, oh, this party or that one fits with what you think. And that's usually what I go for. Though I do tend to vote for the bigger parties, not the newer, smaller ones.","If there was an election today for the Trader Kammer, what party would you vote for? Or what parties would you think about voting for? Art, would you vote at all? Because, I mean, it's your right. You feel like you kind of have to. What I usually say is, well, at least if I vote, I get to whine about all the stuff they're doing wrong. And if I don't vote, then I don't get to whine about it. So, no, I always vote when I get the chance. Thing is, I'm not certain who I would vote for, because usually I just fill in one of those questionnaires and then they say, oh yeah. Like the Stemwijzer. Yeah, yeah, yeah. And they just say like, oh, this party or that one fits with what you think. And that's usually what I go for. Though I do tend to vote for the bigger parties, not the newer, smaller ones.",False,,True
+94,,,,True,Question not identified during extraction,True
+95,,,,True,Question not identified during extraction,True
+96,"So for the first question, if there were an election today, how likely is that you would vote, and if you would vote, which party would you choose? And how likely for you to go vote?","I would choose VVD. now 60% can I ask why I should be more engaged but and I know it's not the correct answer but It's like, you know, what does my one vote do? But, you know, if everyone thinks the same, the system doesn't work, but I'm too selfish.","Interviewer: So for the first question, if there were an election today, how likely is that you would vote and if you would vote, which party would you choose?
+Respondent: I would choose VVD.
+Interviewer: And how likely for you to go vote?
+Respondent: now 60% can I ask why I should be more engaged but and I know it's not the correct answer but
+Respondent: It's like, you know, what does my one vote do?
+Respondent: But, you know, if everyone thinks the same, the system doesn't work, but I'm too selfish.",False,,True
+97,"Okay, so if there was an election to the parliament today, I'll give you a list of parties here. Who would you vote for and why?","Last time I voted for D66, but now I've seen the coalition. I don't think they were the best choice for me. Maybe I should have just stuck to GroenLinks. I voted them last time.","Okay, so if there was an election to the parliament today, I'll give you a list of parties here.
+Who would you vote for and why?
+Last time I voted for D66, but now I've seen the coalition.
+I don't think they were the best choice for me.
+Maybe I should have just stuck to GroenLinks.
+I voted them last time.",False,,True
+98,,,,True,Question not identified during extraction,True
+99,"So if there were an election today and how likely that you would vote and then if you would vote, which party would you choose?","VVD, huh? VVD. I'm going to vote for VVD. VVD? Yeah. VVD.","So if there were an election today and how likely that you would vote and then if you would vote, which party would you choose?
+VVD, huh?
+VVD.
+I'm going to vote for VVD.
+VVD?
+Yeah.
+VVD.",False,,True
+100,,,,True,Question not identified during extraction,True
+101,"If an election were held today, how likely are you to vote? Which party would you vote for?",Ten. Highway.,"If an election were held today, how likely are you to vote?
+Ten.
+Which party would you vote for?
+Highway.",False,,True
+102,"If there were elections today, how biggest chance that you would vote? If you would vote, which party would you vote for?",Yes.,"If there were elections today, how biggest chance that you would vote? Yes. If you would vote, which party would you vote for?",False,,True
+103,"If there were elections today, how biggest chance that you would vote? If you would vote, which party would you vote for?",Yes.,"Interviewer: If there were elections today, how biggest chance that you would vote?
+Respondent: Yes.
+Interviewer: If you would vote, which party would you vote for?",False,,True
+104,"So if there will be an election today, how likely will you participate in the vote? Like how many percentage you will vote for? How likely? And which party you will choose? Is there any other parties you're also considering about?","Oh, like 90%. Yeah, I would choose for PVA Fundings. I found this very hard. I mean, maybe SP. I do agree with that. Like, we have a kind of quite social system. But yeah, I found it very difficult. I don't know a lot of specifics per se.","So if there will be an election today, how likely will you participate in the vote?
+I would participate in the election.
+Like how many percentage you will vote for?
+How likely?
+Oh, like 90%.
+Oh, okay.
+And which party you will choose?
+Probably PVA Fundings.
+Yeah, I would choose for PVA Fundings.
+Yes.
+May I ask why?
+Because I agree with their standpoints.
+I think...
+Yeah, I'm happy that they got chosen now as well for the elections.
+Yes.
+And do you feel any party that represents your views very well?
+I mean, I must say I've had it very difficult to vote every time because I don't think anything necessarily really represents my opinions very well, so I always find it super hard, but for the last election one of my friends she was running...
+She's a part of PvdA GroenLinks, the party, and she explained to me why I should vote for them.
+So that's why I was like, yeah, I think it's good to vote for them.
+Yeah, that's really interesting personal experience.
+Is there any other parties you're also considering about?
+I found this very hard.
+I mean, maybe SP.
+I mean, I do agree with that.
+Like, we have a kind of quite social system.
+But yeah, I found it very difficult.
+Like, I don't know a lot of specifics per se.",False,,True
+105,"So if there were an election today, how likely is that you're going to vote? And if you would vote, which party would you choose?","Um, I'm going to do English because, okay, I don't know if I would vote today because I am not really involved in Dutch politics, although I'm a Dutch person, um, but if I got to vote today I think I would, uh, for the FvD, yeah.","Interviewer: So if there were an election today, how likely is that you're going to vote? And if you would vote, which party would you choose?
+Respondent: Um, I'm going to do English because, okay, I don't know if I would vote today because I am not really involved in Dutch politics, although I'm a Dutch person, um, but if I got to vote today I think I would, uh, for the FvD, yeah.",False,,True
+106,"So if there were an election today, how likely is that you would vote? And if you would vote, which party would you choose?","FVD, yeah, because of the climate.","[SPEAKER_00]: So if there were an election today, how likely is that you would vote?
+[SPEAKER_00]: And if you would vote, which party would you choose?
+[SPEAKER_01]: FVD, yeah, because of the climate. I think the climate rules are a bit different.",False,,True
+107,,,,True,Question not identified during extraction,True
+108,"If there were a parliamentary election today, how likely is it that you would vote? And if you would vote, which party would you choose?","Very likely, I think voting is very important. D66.","Interviewer: If there were a parliamentary election today, how likely is it that you would vote?
+Respondent: Very likely, I think voting is very important.
+Interviewer: And if you would vote, which party would you choose?
+Respondent: D66.",False,,True
+109,"If there was an election today, a parliamentary election, how likely is it that you would vote?",Very likely.,"If there was an election today, a parliamentary election, how likely is it that you would vote?
+Very likely.",False,,True
+110,"First question, if there was a parliamentary election today, how likely is it that you would vote? Who would you vote for?","Very likely, I probably would. Vote.","First question, if there was a parliamentary election today, how likely is it that you would vote?
+Very likely, I probably would.
+Who would you vote for?
+Vote.",False,,True
+111,"If there was a parliamentary election today, how likely is it that you would vote? And who is it that you would vote for? But are there any parties that you're considering this time where you find interesting?","A hundred percent. Yeah, I don't necessarily have one that I always vote for. I would do the quiz you have online, like the parliamentary... Yeah, the STEM advisor. And based off that, I would look into the different ones because it changes like... a lot. So last time I did vote for EFE Day, which I don't necessarily stand by myself, but I was basically not forced to, but my parents put me into the young adult group and basically that's why I decided to vote for them, but I didn't look into the difference. So, I did look into D66 purely because I wanted to know what they wanted to do right now. But, yeah, personally, I don't really like politics due to the fact that I think that a lot of it is being said but not done. So, yeah, I haven't really looked into it that deep.","Interviewer: If there was a parliamentary election today, how likely is it that you would vote?
+Respondent: A hundred percent.
+Interviewer: And who is it that you would vote for?
+Respondent: Yeah, I don't necessarily have one that I always vote for.
+Respondent: I would do the quiz you have online, like the parliamentary... Yeah, the STEM advisor.
+Respondent: And based off that, I would look into the different ones because it changes like... a lot.
+Respondent: So last time I did vote for EFE Day, which I don't necessarily stand by myself, but I was basically not forced to, but my parents put me into the young adult group and basically that's why I decided to vote for them, but I didn't look into the difference.
+Interviewer: But are there any parties that you're considering this time where you find interesting?
+Respondent: So, I did look into D66 purely because I wanted to know what they wanted to do right now.
+Respondent: But, yeah, personally, I don't really like politics due to the fact that I think that a lot of it is being said but not done.
+Respondent: So, yeah, I haven't really looked into it that deep.",False,,True
+112,,,,True,Question not identified during extraction,True
+113,,,,True,Question not identified during extraction,True
+114,"If there were parliamentary elections today, how likely is it that you would vote? Which party?",Grot. I would vote here. Or Pro or Party for the Animals.,"If there were parliamentary elections today, how likely is it that you would vote? Grot. I would vote here. Which party? Or Pro or Party for the Animals.",False,,True
+115,"First question is, if there were parliamentary elections held today, how likely is it that you would vote?
+Who would you vote for?
+Have you considered any other party as well?","I would.
+I would vote for... Why?
+Mostly because I want to see people like me in politics.
+Yes, I have voted in the past for Partij voor de Dieren.","First question is, if there were parliamentary elections held today, how likely is it that you would vote?
+I would.
+Who would you vote for?
+I would vote for... Why?
+Mostly because I want to see people like me in politics.
+Have you considered any other party as well?
+Yes, I have voted in the past for Partij voor de Dieren.",False,,True
+116,,,,True,Question not identified during extraction,True
+117,,,,True,Question not identified during extraction,True
+118,,,,True,Question not identified during extraction,True
+119,,,,True,Question not identified during extraction,True
+120,"If there were Dutch House of Representatives elections today, how large is the chance that you would vote?
+And do you also know which party?
+Which party?
+Have you ever considered other parties?
+Which parties?","One hundred percent.
+Yes.
+VVD.
+Yes, certainly.
+Oh, in the past?
+Yes, D66, CDA, I think.
+Maybe also once PvdA, a very long time ago.","Interviewer: If there were Dutch House of Representatives elections today, how large is the chance that you would vote?
+Interviewer: One hundred percent.
+Interviewer: And do you also know which party?
+Respondent: Yes.
+Interviewer: Which party?
+Interviewer: VVD.
+Interviewer: Have you ever considered other parties?
+Respondent: Yes, certainly.
+Interviewer: Which parties?
+Respondent: Oh, in the past?
+Respondent: Yes, D66, CDA, I think.
+Respondent: Maybe also once PvdA, a very long time ago.",False,,True
+121,,,,True,Question not identified during extraction,True
+122,,,,True,Question not identified during extraction,True
+123,"If there were general elections today, how likely is it that you would vote?
+And which party?","Yes, just always.
+Yes, 21.","Interviewer: If there were general elections today, how likely is it that you would vote?
+Respondent: Yes, just always.
+Interviewer: And which party?
+Respondent: Yes, 21.",False,,True
+124,"Okay, if there was a parliamentary election held today, how likely is it that you would vote? And if you were to consider to vote, which party do you think you would vote for? Here's like a list. Or which parties would you consider?","Honestly, I'm not educated on this topic at all. That's okay. So for me, like any party that is more left, I would say more liberal.","Interviewer: Okay, if there was a parliamentary election held today, how likely is it that you would vote?
+Interviewer: And if you were to consider to vote, which party do you think you would vote for?
+Interviewer: Here's like a list.
+Interviewer: Or which parties would you consider?
+Respondent: Honestly, I'm not educated on this topic at all.
+Respondent: That's okay.
+Respondent: So for me, like any party that is more left, I would say more liberal.",False,,True
+125,"If there would be elections today, which party do you think you would vote for?",So I think I would vote for either... I think probably my first choice would be Denk.,"If there would be elections today, which party do you think you would vote for?
+So I think I would vote for either...
+I think probably my first choice would be Denk.",False,,True
+126,"If there was a parliamentary election today, how likely is it that you would vote? And if you would vote for the party, would you vote for? Are there any parties that you're considering or have considered in the past?","Ten. I would have to read the direct programs of my municipality. How much level am I running? Oh, okay, national. I thought like local. National, I think. Yeah, I would also have to look through the program before. I'm not Dutch, but in my own country, I used to vote like green or social party. So probably more of that spectrum.","Interviewer: If there was a parliamentary election today, how likely is it that you would vote?
+Respondent: Out of one to ten?
+Interviewer: Yeah, sure.
+Respondent: Ten.
+Interviewer: And if you would vote for the party, would you vote for?
+Interviewer: Here's a list.
+Respondent: I would have to read the direct programs of my municipality.
+Respondent: How much level am I running?
+Interviewer: Like the Dutch national elections.
+Respondent: Oh, okay, national.
+Respondent: I thought like local.
+Interviewer: Okay.
+Respondent: National, I think.
+Respondent: Yeah, I would also have to look through the program before.
+Interviewer: Are there any parties that you're considering or have considered in the past?
+Respondent: I'm not Dutch, but in my own country, I used to vote like green or social party.
+Respondent: So probably more of that spectrum.",False,,True
+127,"So if there were parliamentary elections held today, how likely is it that you would vote? Who would you vote for? So you said you're not that certain in your choice?","How likely? Yes. I would definitely vote. I always vote for every political election if I'm allowed to. I don't know for sure yet. Definitely. I voted last time for the SGP, the small Christian Conservative Party. There's a chance that I will vote for them again or otherwise maybe for Ja in 20. No, because I'm not a member of a political party and there are different political parties that I sympathize with and it also depends on the current polls. So if one of the parties that I like is very high in polls and make a chance to win, it's more strategic to vote for them. So I will consider that also in my choice for voting.","So if there were parliamentary elections held today, how likely is it that you would vote? How likely? Yes. I would definitely vote. I always vote for every political election if I'm allowed to. Who would you vote for? I don't know for sure yet. Definitely. I voted last time for the SGP, the small Christian Conservative Party. There's a chance that I will vote for them again or otherwise maybe for Ja in 20. So you said you're not that certain in your choice? No, because I'm not a member of a political party and there are different political parties that I sympathize with and it also depends on the current polls. So if one of the parties that I like is very high in polls and make a chance to win, it's more strategic to vote for them. So I will consider that also in my choice for voting.",False,,True
+128,,,,True,Question not identified during extraction,True
+129,"If there was a parliamentary election held today, how likely is it that you would vote?
+And which party would you vote for?
+Are there any other parties you would consider?","I would vote, yeah.
+I would first have to do some research, but I would vote.
+I think I would vote for what I did the last time, GroenLinks PvdA.
+No, actually.","If there was a parliamentary election held today, how likely is it that you would vote?
+I would vote, yeah.
+I would first have to do some research, but I would vote.
+And which party would you vote for?
+Here's a list.
+I think I would vote for what I did the last time, GroenLinks PvdA.
+Are there any other parties you would consider?
+No, actually.",False,,True
+130,,,,True,Question not identified during extraction,True
+131,,,,True,Question not identified during extraction,True
+132,"If there were general elections today, how likely is it that you would vote?
+And for which party?",Hundred percent.,"Interviewer: If there were general elections today, how likely is it that you would vote?
+Respondent: Hundred percent.
+Interviewer: And for which party?",False,,True
+133,"If the parliamentary elections were today, how likely are you to vote?
+Okay, and for which party?","Ten out of ten.
+D66.","Interviewer: If the parliamentary elections were today, how likely are you to vote?
+Respondent: Ten out of ten.
+Interviewer: Okay, and for which party?
+Respondent: D66.",False,,True
+134,,,,True,Question not identified during extraction,True
+135,"If there were two parliamentary elections today, would you then vote?",Yes.,"Interviewer: If there were two parliamentary elections today, would you then vote?
+Respondent: Yes.
+Interviewer: And for which party?
+Respondent: GroenLinks.",False,,True
+136,,,,True,Question not identified during extraction,True
+137,,,,True,Question not identified during extraction,True
+138,"If there was a parliamentary election today, what are the chances that you would vote? I'll give you this list of parties. Yes. Which of the parties would you vote for if the parliamentary elections were today? Your top one, and then we can go into the other ones. I'll ask you about them.","Oh, 100%. Well, I'm currently in Hoes and I have to vote in Gouda, so I'll just travel, I guess. But if I'm in Gouda, I would 100% vote. Should I give a top three or just a one? I would vote CDA, the Christian Democratic Party.","If there was a parliamentary election today, what are the chances that you would vote?
+Oh, 100%.
+100%.
+Well, I'm currently in Hoes and I have to vote in Gouda, so I'll just travel, I guess.
+But if I'm in Gouda, I would 100% vote.
+Okay.
+I'll give you this list of parties.
+Yes.
+Which of the parties would you vote for if the parliamentary elections were today?
+Should I give a top three or just a one?
+Your top one, and then we can go into the other ones.
+I'll ask you about them.
+I would vote CDA, the Christian Democratic Party.",False,,True
+139,"Okay, if there was a parliamentary election held today, how likely is it that you would vote? And which party would you vote for?","It's very likely, yes. Here is a list if you'd like to vote. I would vote for the morning space, yeah.","Interviewer: Okay, if there was a parliamentary election held today, how likely is it that you would vote?
+Respondent: It's very likely, yes.
+Interviewer: And which party would you vote for?
+Respondent: Here is a list if you'd like to vote.
+Respondent: I would vote for the morning space, yeah.",True,Uncertain party name 'morning space' may be a transcription error; unable to confidently correct.,True
+140,"Okay, so I'm going to start by asking you if the parliamentary elections were held today, how likely is it that you would vote? Okay, and if you were to vote, which party would you vote for?",D66.,"Interviewer: Okay, so I'm going to start by asking you if the parliamentary elections were held today, how likely is it that you would vote?
+Interviewer: I would definitely vote.
+Interviewer: Yeah.
+Interviewer: Okay, and if you were to vote, which party would you vote for?
+Interviewer: We have a list of parties over here.
+Respondent: D66.",False,,True
+141,"If there will be an election today, how likely will you vote? Can I ask which party will you choose?",100%. I think D66.,"If there will be an election today, how likely will you vote?
+100%.
+Can I ask which party will you choose?
+I think D66.",False,,True
+142,,,,True,Question not identified during extraction,True
+143,"If there was a parliamentary election held today, how likely is it that you would vote? And what party would you vote for? Here is the list.","Because I'm out of 10 or like a 9 probably. Probably GroenLinks, PvdA, or D66.","If there was a parliamentary election held today, how likely is it that you would vote? Because I'm out of 10 or like a 9 probably. And what party would you vote for? Here is the list. Probably GroenLinks, PvdA, or D66.",False,,True
+144,"So I'm going to start the interview by asking you if the elections were held today, how likely is it that you would vote? Okay, can I ask which party you would vote for?","I would vote, and also the same as I have voted in the last elections. I have a list of parties over here. This is 60.","So I'm going to start the interview by asking you if the elections were held today, how likely is it that you would vote? I would vote, and also the same as I have voted in the last elections. Okay, can I ask which party you would vote for? I have a list of parties over here. This is 60.",False,,True
+145,"If there were a second parliamentary election today, what is the chance that you would vote?
+Which party would you be a list candidate of parties?
+Are there any other parties?","100 percent.
+I am PVV.
+The Islamic culture, in my view, does not fit so well with our culture.","Interviewer: If there were a second parliamentary election today, what is the chance that you would vote?
+Respondent: 100 percent.
+Interviewer: Which party would you be a list candidate of parties?
+Respondent: I am PVV.
+Interviewer: Are there any other parties?
+Respondent: The Islamic culture, in my view, does not fit so well with our culture.",False,,True
+146,"So I'm going to start by asking you if the parliamentary elections were held today, how likely is it that you would vote? Just say that you will vote.","Like... My help is effen. Yeah, I would like to vote on CDA or something like that.","So I'm going to start by asking you if the parliamentary elections were held today, how likely is it that you would vote?
+Like... My help is effen.
+Just say that you will vote.
+Yeah, I would like to vote on CDA or something like that.",False,,True
+147,"So I'm going to start the interview by asking you if the elections were held today, how likely is it that you would vote? And if you were to vote, which party would you vote for? Okay, are there also any other parties you're considering?","I will vote. Okay, so very likely. SGP. No, I don't think so.","So I'm going to start the interview by asking you if the elections were held today, how likely is it that you would vote?
+I will vote.
+Okay, so very likely.
+And if you were to vote, which party would you vote for?
+SGP.
+Okay, are there also any other parties you're considering?
+No, I don't think so.",False,,True
+148,"So if the parliamentary elections were today, what are the chances that you'd vote? And if you had to consider other parties, which parties would you consider?",100% and I would vote to the PvdA. I think it's a bit hard.,"Interviewer: So if the parliamentary elections were today, what are the chances that you'd vote?
+Respondent: 100% and I would vote to the PvdA.
+Interviewer: And if you had to consider other parties, which parties would you consider?
+Respondent: I think it's a bit hard.",False,,True
+149,"If there will be an election today, how likely will you vote? Parliamentary? How likely? How many percent? May I ask which party you would choose? And how certain are you in your choice on a scale zero to time? So there's a 6. Since 6 is not very high, is there any other parties also under your consideration?","It depends on whether it's national or local. Yes, I think I will vote. Maybe 25. Here are all the parties. So much. I think now I will choose this one. Yes. Because I think they want some different things for the Netherlands all the way and they are also, I'm an entrepreneur, it's a small business so they are good for entrepreneurs, for business and lower taxes because you have to pay so much and so many rules, in my opinion too much, and they have some opinions that it's possible maybe to change. Yeah, there are so many options in the Netherlands as you see, so maybe like 60% or something. Yeah, so I think there are, like, in my opinion there are too many parties in the Netherlands because in most countries you have only 4 or 5 or maybe less, but yes there are other parties I can vote for because they have almost the same points, so I think it would be better that the parties go together in one bigger party than all small parties; that would be interesting.","If there will be an election today, how likely will you vote? Parliamentary? How likely? How many percent? May I ask which party you would choose? And how certain are you in your choice on a scale zero to time? So there's a 6. Since 6 is not very high, is there any other parties also under your consideration?
+
+It depends on whether it's national or local. Yes, I think I will vote. Maybe 25. Here are all the parties. So much. I think now I will choose this one. Yes. Because I think they want some different things for the Netherlands all the way and they are also, I'm an entrepreneur, it's a small business so they are good for entrepreneurs, for business and lower taxes because you have to pay so much and so many rules, in my opinion too much, and they have some opinions that it's possible maybe to change. Yeah, there are so many options in the Netherlands as you see, so maybe like 60% or something. Yeah, so I think there are, like, in my opinion there are too many parties in the Netherlands because in most countries you have only 4 or 5 or maybe less, but yes there are other parties I can vote for because they have almost the same points, so I think it would be better that the parties go together in one bigger party than all small parties; that would be interesting.",False,,True
+150,"If there was a parliamentary election today, what are the chances that you would vote? From this list of parties, which party do you think you would vote for?",I always vote. This time VVD.,"If there was a parliamentary election today, what are the chances that you would vote?
+I always vote.
+From this list of parties, which party do you think you would vote for?
+This time VVD.",False,,True
+151,"If there were the House of Representatives elections today, would you vote?
+Which party would you vote for?","Yes, always.
+For the Christian Union.","If there were the House of Representatives elections today, would you vote?
+Yes, always.
+Which party would you vote for?
+For the Christian Union.",False,,True
+152,"Okay, so I'm going to start by asking you if the parliamentary elections were held today, how likely is it that you would vote? Can you identify which one that is?","I would vote for the Labour Party, Green Party. This, Progressive.","Okay, so I'm going to start by asking you if the parliamentary elections were held today, how likely is it that you would vote?
+I would vote for the Labour Party, Green Party.
+Can you identify which one that is?
+This, Progressive.",False,,True
+153,"If there will be an election today, how likely will you vote? Parliamentary? How likely? How many percent? May I ask which party you would choose? And how certain are you in your choice on a scale zero to ten? Since 6 is not very high, is there any other parties also under your consideration?","It depends on whether it's national or local. Yes, I think I will vote. Maybe 25. Here are all the parties. So much. I think now I will choose this one. Yes. Because I think they want some different things for the Netherlands all the way and they are also, I'm an entrepreneur, it's a small business so they are good for entrepreneurs, for business and lower taxes because you have to pay so much and so many rules, in my opinion too much and they have some opinions that it's possible maybe to change. Yeah, there are so many options in the net as you see, so maybe like 60% or something. Yeah, so I think there are like, I think in my opinion there are too many parties in the net because in most countries you have only 4 or 5 or maybe less but yes there are other parties I can vote for because they have almost the same points so I think it would be better that the parties go together in one bigger party than all small parties that would be interesting.","Interviewer: If there will be an election today, how likely will you vote?
+Respondent: It depends on whether it's national or local.
+Interviewer: Parliamentary?
+Respondent: Yes, I think I will vote.
+Interviewer: How likely?
+Interviewer: How many percent?
+Respondent: Maybe 25.
+Interviewer: May I ask which party you would choose?
+Respondent: Here are all the parties.
+Respondent: So much.
+Respondent: I think now I will choose this one.
+Respondent: Yes.
+Interviewer: And how certain are you in your choice on a scale zero to ten?
+Respondent: Because I think they want some different things for the Netherlands all the way and they are also, I'm an entrepreneur, it's a small business so they are good for entrepreneurs, for business and lower taxes because you have to pay so much and so many rules, in my opinion too much and they have some opinions that it's possible maybe to change.
+Interviewer: So there's a 6.
+Interviewer: Since 6 is not very high, is there any other parties also under your consideration?
+Respondent: Yeah, so I think there are like, I think in my opinion there are too many parties in the net because in most countries you have only 4 or 5 or maybe less but yes there are other parties I can vote for because they have almost the same points so I think it would be better that the parties go together in one bigger party than all small parties that would be interesting.",False,,True
+154,"So, if the parliamentary elections were today, what are the chances that you would vote? And if you were to vote, which of these parties would you vote for? Which party would you vote for?","Big. 80%, 90%. I'd rather say which I wouldn't vote on. It's like the Party for the Animals. It's too, too much. Maybe there's so many you don't even know about. Too many parties. Blank, I think, blank. Because I'm almost swapping.","Interviewer: So, if the parliamentary elections were today, what are the chances that you would vote?
+Respondent: Big.
+Interviewer: 80%, 90%.
+Interviewer: Okay.
+Interviewer: And what about the 10%?
+Interviewer: What would stop you from voting?
+Respondent: Yeah, that's a good question.
+Respondent: Maybe the trust I have now in the politics today.
+Respondent: Or maybe just to escape, you know, 100% so definitely.
+Respondent: So, maybe that.
+Interviewer: Just me.
+Respondent: Okay.
+Interviewer: Okay.
+Interviewer: And if you were to vote, which of these parties would you vote for?
+Interviewer: Which party would you vote for?
+Respondent: I'd rather say which I wouldn't vote on.
+Respondent: It's like the Party for the Animals.
+Respondent: It's too, too much.
+Respondent: Maybe there's so many you don't even know about.
+Respondent: Too many parties.
+Respondent: Blank, I think, blank.
+Respondent: Because I'm almost swapping.",False,,True
+155,"Okay, so if parliamentary elections were today, what are the chances that you would have?","I think 9 or 10 because I really like to vote, because I think you should do it, because you have the choice. I am a student, so I think differently than my parents because I want a living and other rights than them, so I want to choose for myself.","Okay, so if parliamentary elections were today, what are the chances that you would have?
+I think 9 or 10 because I really like to vote, because I think you should do it, because you have the choice. I am a student, so I think differently than my parents because I want a living and other rights than them, so I want to choose for myself.",False,,True
+156,"So I'm going to start by asking you if the parliamentary elections were held today, how likely is it that you would vote? And if you were to vote, which party would you vote for? Are there any other parties you're considering?","100%. Uh, D66.","Interviewer: So I'm going to start by asking you if the parliamentary elections were held today, how likely is it that you would vote?
+Respondent: 100%.
+Interviewer: Okay.
+Interviewer: And if you were to vote, which party would you vote for?
+Respondent: We have a list of parties over here.
+Respondent: The second one.
+Respondent: So, .
+Respondent: Yeah.
+Interviewer: Okay.
+Interviewer: Can you tell me why?
+Respondent: It's my party.
+Interviewer: What is the main reason that you want to vote for this party?
+Respondent: It's a Green Party.
+Interviewer: And that's what you care about?
+Respondent: Yes.
+Interviewer: Do you feel like the party aligns with your views well?
+Respondent: Yes.
+Interviewer: So they represent your views well, if you like?
+Respondent: Yes.
+Interviewer: Okay.
+Interviewer: On a scale of 0 to 10, how certain are you about your political choice?
+Respondent: Oh, 100%.
+Interviewer: Very certain?
+Respondent: Yes.
+Interviewer: Okay.
+Interviewer: Are there any parts of the decision that you're unsure about?
+Respondent: No.
+Interviewer: Okay.
+Interviewer: Are there any other parties you're considering?
+Respondent: Uh, D66.
+Interviewer: Okay.",False,,True
+157,"If there was a parliamentary election held today, how likely is it that you would vote? Here's a list if you are considering any parties.","Most likely, so I would go. I don't know what, but... Yeah, mostly a little bit right. Something like that.","Interviewer: If there was a parliamentary election held today, how likely is it that you would vote?
+Respondent: Most likely, so I would go.
+Respondent: I don't know what, but...
+Interviewer: Here's a list if you are considering any parties.
+Respondent: Yeah, mostly a little bit right.
+Respondent: Something like that.",False,,True
+158,"So the first question is, if you today were the second chamber election, would you vote?
+And on a scale of 0 to 100%, do you think you will 100% definitely vote?
+Which party from this list would you vote for?
+Do you perhaps have a party that you lean towards then?
+Or maybe a certain direction?","Yes.
+I think 90%, because I have to read up properly first.
+Yes, I actually couldn't really say that now.
+I can say where I have voted.
+Well, I voted for D66 the last time.","So the first question is, if you today were the second chamber election, would you vote?
+Yes.
+And on a scale of 0 to 100%, do you think you will 100% definitely vote?
+I think 90%, because I have to read up properly first.
+Yes, yes.
+Which party from this list would you vote for?
+Yes, I actually couldn't really say that now.
+I can say where I have voted.
+Do you perhaps have a party that you lean towards then?
+Or maybe a certain direction?
+Well, I voted for D66 the last time.",False,,True
+159,"My first question is, if we had the House of Representatives elections today, would you vote?
+And which party would you vote for?","I would definitely vote.
+And I would just vote CDA again.","Interviewer: My first question is, if we had the House of Representatives elections today, would you vote?
+Interviewer: And which party would you vote for?
+Respondent: I would definitely vote.
+Respondent: And I would just vote CDA again.",False,,True
+160,,,,True,Question not identified during extraction,True
+161,"Then I would like to start with, if there were parliamentary elections today, what is the chance that you would vote?
+I would say 100%?
+Which party would you vote for?","Big.
+100%, yes.
+KVDA GroenLinks.","Interviewer: Then I would like to start with, if there were parliamentary elections today, what is the chance that you would vote?
+Respondent: Big.
+Interviewer: I would say 100%?
+Respondent: 100%, yes.
+Interviewer: Which party would you vote for?
+Respondent: KVDA GroenLinks.
+Interviewer: KVDA GroenLinks.",False,,True
+162,,,,True,Question not identified during extraction,True
+163,,,,True,Question not identified during extraction,True
+164,"So I'm going to start by asking you if the elections were held today, how likely is it that you would vote?
+Okay, and if you were to vote, which party would you choose to vote for?
+Are there any parties you're considering at the moment?","Well, I think I will vote.
+Yeah, I want to vote, but I couldn't vote last year because I wasn't 18.
+I turned 18 at the end of the year, so I think I'll be voting the next elections.
+Yeah, I'm not sure.
+I think I need to do, like, research first before I vote on any of the parties.
+I think PFF, like the first one.
+And I haven't, like, thought about any other parties, just for now.","Interviewer: So I'm going to start by asking you if the elections were held today, how likely is it that you would vote?
+Respondent: Well, I think I will vote.
+Respondent: Yeah, I want to vote, but I couldn't vote last year because I wasn't 18.
+Respondent: I turned 18 at the end of the year, so I think I'll be voting the next elections.
+Interviewer: Okay, and if you were to vote, which party would you choose to vote for?
+Interviewer: We have a list of parties over here.
+Respondent: Yeah, I'm not sure.
+Respondent: I think I need to do, like, research first before I vote on any of the parties.
+Interviewer: But, yeah, I'm not sure.
+Interviewer: Are there any parties you're considering at the moment?
+Respondent: I think PFF, like the first one.
+Respondent: And I haven't, like, thought about any other parties, just for now.",False,,True
+165,"So I'm going to start by asking you if the elections were held today, how likely is it that you would vote?
+Okay, and if you were to vote, which party would you choose to vote for?
+Are there any parties you're considering at the moment?","Well, I think I will vote.
+Yeah, I want to vote, but I couldn't vote last year because I wasn't 18.
+I turned 18 at the end of the year, so I think I'll be voting the next elections.
+Yeah, I'm not sure.
+I think I need to do, like, research first before I vote on any of the parties.
+I think PFF, like the first one.
+And I haven't, like, thought about any other parties, just for now.","Interviewer: So I'm going to start by asking you if the elections were held today, how likely is it that you would vote?
+Respondent: Well, I think I will vote.
+Respondent: Yeah, I want to vote, but I couldn't vote last year because I wasn't 18.
+Respondent: I turned 18 at the end of the year, so I think I'll be voting the next elections.
+Interviewer: Okay, and if you were to vote, which party would you choose to vote for?
+Interviewer: We have a list of parties over here.
+Respondent: Yeah, I'm not sure.
+Respondent: I think I need to do, like, research first before I vote on any of the parties.
+Interviewer: But, yeah, I'm not sure.
+Interviewer: Are there any parties you're considering at the moment?
+Respondent: I think PFF, like the first one.
+Respondent: And I haven't, like, thought about any other parties, just for now.",False,,True
+166,,,,True,Question not identified during extraction,True
+167,"First, if today were the general election, how likely are you to vote? And which party would you vote for?",100 percent. I don't know yet.,"Interviewer: First, if today were the general election, how likely are you to vote?
+Respondent: 100 percent.
+Interviewer: 100 percent.
+Interviewer: And which party would you vote for?
+Respondent: I don't know yet.
+Interviewer: You don't know?
+Interviewer: No, I already asked that a moment ago.
+Interviewer: Okay, you don't know.
+Interviewer: No.",False,,True
+168,"So I'm going to start by asking you if the elections were held today, how likely is it that you would vote? And if you were to vote, which party would you vote for?",I would definitely vote. I think it's really important.,"So I'm going to start by asking you if the elections were held today, how likely is it that you would vote?
+I would definitely vote.
+I think it's really important.
+And if you were to vote, which party would you vote for?
+We have a list of parties over here.
+GroenLinks BWDH.
+Can I know why?",False,,True
+169,,,,True,Question not identified during extraction,True
+170,"I'm going to start by asking you if the parliamentary elections were held today, how likely is it that you would vote? And if you were to vote, which party would you vote for?","I would vote definitely again, yeah. I would vote GroenLinks, BVDA.","I'm going to start by asking you if the parliamentary elections were held today, how likely is it that you would vote? I would vote definitely again, yeah. And if you were to vote, which party would you vote for? I would vote GroenLinks, BVDA.",True,"Uncertain party name ""BVDA"" may be a transcription error; unable to confidently correct.",True
+171,"So I'm going to start by asking you if the parliamentary elections were held today, how likely is it that you would vote? And if you were to vote, which party would you vote for?",I would probably vote. I'd rather not say.,"Interviewer: So I'm going to start by asking you if the parliamentary elections were held today, how likely is it that you would vote?
+Respondent: I would probably vote.
+Interviewer: And if you were to vote, which party would you vote for?
+Respondent: I'd rather not say.",False,,True
+172,"So I'm going to start the interview by asking you if the parliamentary elections were called today, how likely is it that you would vote? And if you were to vote, which party would you vote for?","Very likely, yeah. That would be the SP, so Lister's party.","Interviewer: So I'm going to start the interview by asking you if the parliamentary elections were called today, how likely is it that you would vote?
+Respondent: Very likely, yeah.
+Interviewer: And if you were to vote, which party would you vote for?
+Interviewer: We have a list of parties over here.
+Respondent: That would be the SP, so Lister's party.",False,,True
+173,"Okay, so, it has already been asked in the questionnaire, but if today were the House of Representatives elections, how big is the chance that you would vote? And if you would vote, which party would you vote for?","Eh, big.","Interviewer: Okay, so, it has already been asked in the questionnaire, but if today were the House of Representatives elections, how big is the chance that you would vote?
+Respondent: Eh, big.
+Interviewer: Big, okay.
+Interviewer: And if you would vote, which party would you vote for?
+Respondent: PVV.
+Interviewer: PVV, yes.
+Interviewer: Okay.
+Interviewer: And what was the main reason for that choice?",False,,True
+174,,,,True,Question not identified during extraction,True
+175,,,,True,Question not identified during extraction,True
+176,"So I'm going to start by asking you if the parliamentary elections were held today, how likely is it that you would vote?
+And if you were to vote, which party would you vote for?","I would vote, yes. D66.","So I'm going to start by asking you if the parliamentary elections were held today, how likely is it that you would vote?
+I would vote, yes.
+And if you were to vote, which party would you vote for?
+We have a list of parties over here.
+D66.",False,,True
+177,,,,True,Question not identified during extraction,True
+178,"Okay, so I'm going to start the interview by asking you if the parliamentary elections were held today, how likely is it that you would vote? And if you were to vote, which party would you vote for?","I would definitely vote, yeah, like 10 out of 10. Partij voor de Dieren, probably. I don't know how you say it. Okay, yeah, I would like to vote on the left. I think Partij voor de Dieren, but otherwise also GroenLinks, PvdA, would also be an option. Yeah, I don't know how you like say your... like left or right? Yeah, left. I don't know if you would understand it because I think it's like progressive or something. Yeah, I always get confused by it, but I would definitely vote like left wing, but probably Partij voor de Vier.","Interviewer: Okay, so I'm going to start the interview by asking you if the parliamentary elections were held today, how likely is it that you would vote?
+Interviewer: And if you were to vote, which party would you vote for?
+Interviewer: We have a list of parties over here.
+Respondent: I would definitely vote, yeah, like 10 out of 10.
+Respondent: Partij voor de Dieren, probably.
+Respondent: I don't know how you say it.
+Interviewer: Oh, you can also feel free to speak Dutch anytime you feel comfortable.
+Respondent: Okay, yeah, I would like to vote on the left.
+Respondent: I think Partij voor de Dieren, but otherwise also GroenLinks, PvdA, would also be an option.
+Respondent: Yeah, I don't know how you like say your... like left or right?
+Respondent: Yeah, left.
+Respondent: I don't know if you would understand it because I think it's like progressive or something.
+Respondent: Yeah, I always get confused by it, but I would definitely vote like left wing, but probably Partij voor de Vier.",True,Uncertain party name 'Partij voor de Vier' could be a transcription error.,True
+179,"If there were Dutch House of Representatives elections today, how likely would you be to vote? And if you would vote, for which party?",,"If there were Dutch House of Representatives elections today, how likely would you be to vote?
+Large.
+And if you would vote, for which party?
+I don't know.",False,,True
+180,,,,True,Question not identified during extraction,True
+181,"If the House of Representatives elections were held today, how likely is it that you would vote? And for whom would you vote if the election were held today?",Yes. For the CDA.,"Respondent: Yes.
+Interviewer: And then the first question is actually again a question.
+Interviewer: If the House of Representatives elections were held today, how likely is it that you would vote?
+Interviewer: Well, you already said that.
+Interviewer: But how large would the chance be?
+Interviewer: One out of two.
+Interviewer: Ten.
+Interviewer: So you will definitely vote.
+Interviewer: And for whom would you vote if the election were held today?
+Respondent: For the CDA.",False,,True
+182,"The parliamentary elections would be, how big is the chance that you would vote? If you would vote, which party would you vote for?","Yes, I just filled that in, I said the A GroenLinks.","The parliamentary elections would be, how big is the chance that you would vote?
+If you would vote, which party would you vote for?
+Yes, I just filled that in, I said the A GroenLinks.",False,,True
+183,"If today were the parliamentary elections, how likely is it that you would vote? And if you would vote, which party is it about?","100 percent. Yes, DENK is there.","Interviewer: If today were the parliamentary elections, how likely is it that you would vote?
+Respondent: 100 percent.
+Interviewer: And if you would vote, which party is it about?
+Respondent: Yes, DENK is there.",False,,True
+184,"If the House of Representatives elections were held today, how likely is it that you would vote? And if you voted, which party would you vote for?","Yes, around percent. VVD.","If the House of Representatives elections were held today, how likely is it that you would vote?
+And if you voted, which party would you vote for?
+That was also here?
+Yes, yes.
+But we will just realize them apart.
+Oh, okay, okay.
+Well, around percent.
+Would you now have to vote?
+On the spot, so to speak.
+Yes, around percent.
+Yes.
+And for which party?
+VVD.",False,,True
+185,"If today the House of Representatives elections were held, how likely is it that you would vote? If you would vote, which party would you vote for? And which other parties have you considered?","Yes, I just filled that in. 100%. I have voted for D66 before. And I would probably now again vote for Party for the Animals. PvdA GroenLinks. Yes. D66.","Interviewer: If today the House of Representatives elections were held, how likely is it that you would vote?
+Respondent: Yes, I just filled that in.
+Interviewer: So the likelihood is just yes, 100%.
+Interviewer: 100%.
+Respondent: 100%.
+Interviewer: And also another question that was in the survey.
+Interviewer: If you would vote, which party would you vote for?
+Respondent: I have voted for D66 before.
+Respondent: And I would probably now again vote for Party for the Animals.
+Interviewer: What was the main reason for that choice?
+... (intervening discussion omitted for brevity) ...
+Interviewer: And which other parties have you considered?
+Respondent: PvdA GroenLinks.
+Respondent: Yes.
+Respondent: D66.",False,,True
+186,"If there were Dutch House of Representatives elections today, how likely is it that you would vote?
+If you vote, which party would you vote for?
+Still trying to get the left into power once, so GroenLinks, PvdA. What is the main reason for the choice?","Yes, because after many years, 15 years of Rutte (VVD) and the dismantling of our welfare state, I think it is time that we think a bit more socially again and that we again share the burdens together and not that the rich
+Every time they have a little advantage and that the people who work and who are poor and actually need help have to figure it out themselves.
+So I am for social policy and I am quite willing to, for example, have less benefit there.
+So because I think they all carry it, collectively.","Interviewer: If there were Dutch House of Representatives elections today, how likely is it that you would vote?
+Interviewer: If you vote, which party would you vote for?
+Interviewer: Still trying to get the left into power once, so GroenLinks, PvdA. What is the main reason for the choice?
+Respondent: Yes, because after many years, 15 years of Rutte (VVD) and the dismantling of our welfare state, I think it is time that we think a bit more socially again and that we again share the burdens together and not that the rich
+Respondent: Every time they have a little advantage and that the people who work and who are poor and actually need help have to figure it out themselves.
+Respondent: So I am for social policy and I am quite willing to, for example, have less benefit there.
+Respondent: So because I think they all carry it, collectively.",False,,True
+187,,,,True,Question not identified during extraction,True
+188,,,,True,Question not identified during extraction,True
+189,,,,True,Question not identified during extraction,True
+190,"You had this just, as is appropriate, already filled in, but if there were today Tweede Kamer elections, how big is the chance that you would vote?
+And if you would vote, which party would you vote for?",I would definitely 100% go vote and then probably be well on the left.,"You had this just, as is appropriate, already filled in, but if there were today Tweede Kamer elections, how big is the chance that you would vote?
+And if you would vote, which party would you vote for?
+I would definitely 100% go vote and then probably be well on the left.",False,,True
+191,,,,True,Question not identified during extraction,True
+192,"If there were Tweede Kamer elections today, how likely is it that you would vote?
+And if you would vote, which party would you vote for?","One hundred.
+I would again vote for Volt.","Interviewer: If there were Tweede Kamer elections today, how likely is it that you would vote?
+Respondent: One hundred.
+Interviewer: And if you would vote, which party would you vote for?
+Respondent: I have this list here.
+Respondent: I would again vote for Volt.",False,,True
+193,,,,True,Question not identified during extraction,True
+194,,,,True,Question not identified during extraction,True
+195,"First of all, as the first question, if there were elections today, national elections, how big is the chance that you would go voting?
+Okay, so now you wouldn't know that because there would be no debates going on?","I will anyway vote, but I don't know what kind of party I would vote for.
+I always decide that only at the last moment.
+It depends on what the week before two weeks plays, nationally or something.
+It follows then the debates and after the impetus of the debates makes my choice.","Interviewer: First of all, as the first question, if there were elections today, national elections, how big is the chance that you would go voting?
+Respondent: I will anyway vote, but I don't know what kind of party I would vote for.
+Respondent: I always decide that only at the last moment.
+Respondent: It depends on what the week before two weeks plays, nationally or something.
+Respondent: It follows then the debates and after the impetus of the debates makes my choice.
+Interviewer: Okay, so now you wouldn't know that because there would be no debates going on?",False,,True
+196,"If there were general elections tonight, which party would you vote for?",VVD.,"Interviewer: If there were general elections tonight, which party would you vote for?
+Respondent: VVD.",False,,True
+197,"So, if there was a parliamentary election today, what are the chances that you would vote?
+Which of those parties do you think you'd vote for if the elections were today?","I would vote, definitely, yes.
+Party for the Animals.","Interviewer: So, if there was a parliamentary election today, what are the chances that you would vote?
+Respondent: I would vote, definitely, yes.
+Interviewer: I'll give you this list of parties over here.
+Interviewer: Which of those parties do you think you'd vote for if the elections were today?
+Respondent: Party for the Animals.",False,,True
+198,"First, just a question for you: if today were the House of Representatives elections, how big is the chance that you would go vote?
+No?
+Not at all, a bit towards a few parties?
+And what parties would those be?
+Because you maybe have D66 in mind?
+This is the list, maybe that is fine for you.
+Okay, okay.
+And that was for the national election?
+Yes.
+Okay, alright.","I just seven and I have filled, so I would vote, but on plat no idea.
+Yes, it is very varied.
+One time Forum for Democracy.
+That had some strong points.
+But there are also parties that really wel plank mee zelf geslagen.
+I would not have voted for D66, but they also voted for D66.
+But that just doesn't come up.
+No, I was in the Forum for Democracy, Nieuw Nederland or something.
+There was another one.
+Just looking.
+Yes, I have also voted for the PVV once, but that also a kloptje nagekomen.
+BBB I have also over na gezeten think I for a while.
+Yes, no, it was a very small party.
+I think it was Nieuw-Nederland or something.
+It was really a very small party.
+It was also all the way on the right on the ballot.","Interviewer: First, just a question for you: if today were the House of Representatives elections, how big is the chance that you would go vote?
+Respondent: I just seven and I have filled, so I would vote, but on plat no idea.
+Interviewer: No?
+Interviewer: Not at all, a bit towards a few parties?
+Respondent: Yes, it is very varied.
+Respondent: One time Forum for Democracy.
+Respondent: That had some strong points.
+Respondent: But there are also parties that really wel plank mee zelf geslagen.
+Interviewer: And what parties would those be?
+Respondent: I would not have voted for D66, but they also voted for D66.
+Respondent: But that just doesn't come up.
+Interviewer: Because you maybe have D66 in mind?
+Respondent: No, I was in the Forum for Democracy, Nieuw Nederland or something.
+Respondent: There was another one.
+Interviewer: This is the list, maybe that is fine for you.
+Respondent: Just looking.
+Respondent: Yes, I have also voted for the PVV once, but that also a kloptje nagekomen.
+Respondent: BBB I have also over na gezeten think I for a while.
+Respondent: Yes, no, it was a very small party.
+Respondent: I think it was Nieuw-Nederland or something.
+Respondent: It was really a very small party.
+Respondent: It was also all the way on the right on the ballot.
+Interviewer: And that was for the national election?
+Interviewer: Yes.
+Interviewer: Okay, alright.",False,,True
+199,"So my first question is going to be, if the parliamentary elections were held today, how likely is it that you would vote? And if you were to vote, which party would you vote for?","100%.
+Yeah, I was doubting now, because I voted Progressive Nederland, so GroenLinks PvdA, but now I think I'm more... I'm always a bit on the left side of the political spectrum, but I would say D66.","Interviewer: So my first question is going to be, if the parliamentary elections were held today, how likely is it that you would vote?
+Respondent: 100%.
+Interviewer: And if you were to vote, which party would you vote for?
+Interviewer: We have a list of parties over here.
+Respondent: Yeah, I was doubting now, because I voted Progressive Nederland, so GroenLinks PvdA, but now I think I'm more...
+Respondent: I'm always a bit on the left side of the political spectrum, but I would say D66.",True,"Uncertainty about the phrase ""Progressive Nederland"" as a party name; it may be a transcription error or non‑standard term.",True
+200,,,,True,Question not identified during extraction,True
+201,"Well, my first question, if the elections were today, the biggest chance that you would go vote? And if you would vote, for which party would it be? Are there also other parties that you would consider?","One hundred percent. GroenLinks, so now pro‑Netherlands. No, not really actually.","Interviewer: Well, my first question, if the elections were today, the biggest chance that you would go vote?
+Respondent: One hundred percent.
+Interviewer: And if you would vote, for which party would it be?
+Respondent: GroenLinks, so now pro‑Netherlands.
+Interviewer: Are there also other parties that you would consider?
+Respondent: No, not really actually.",False,,True
+202,"If there was a parliamentary election held today, how likely is it that you would vote? And what party would you vote for here?","Very likely. I would probably vote for either Focusing the Netherlands or the SPA, so the Socialist Party. Or Bahrain, honestly. I think maybe Bahrain would be the most likely one.","Interviewer: If there was a parliamentary election held today, how likely is it that you would vote?
+Respondent: Very likely.
+Interviewer: And what party would you vote for here?
+Respondent: I would probably vote for either Focusing the Netherlands or the SPA, so the Socialist Party. Or Bahrain, honestly. I think maybe Bahrain would be the most likely one.",True,Uncertain identification of party names 'Focusing the Netherlands' and 'Bahrain'; could not confidently correct to standard Dutch party names.,True
+203,"The first question I have for you is, if there were now general elections, how big is the chance that you would go vote?
+Also ask which party you... D66.","I had already filled that in.
+That is 100 percent.
+100 percent, look.
+D66.","The first question I have for you is, if there were now general elections, how big is the chance that you would go vote?
+I had already filled that in.
+That is 100 percent.
+100 percent, look.
+Also ask which party you... D66.
+D66.",False,,True
+204,"If there was a parliamentary election today, what are the chances that you would vote? So for the no part, why do you think you would not vote? And if I pass you this list of parties, if let's say you were to vote from the 50-50, which of the parties would you vote for? It's D66, right? From the other party, so you said D66, if not D66, which other ones would you think about?","75%. No, I have the time, but it's not... ...important. I think... Yeah. In the last few years I have not followed anything.","If there was a parliamentary election today, what are the chances that you would vote?
+Where I would vote, do you?
+75%.
+Okay, why?
+When I'm in the opportunity.
+Can you understand it when I speak Dutch?
+Or do you prefer English?
+I prefer English, but maybe if you can speak in English, but then if there's a word that you don't understand or that you can't say, maybe you can switch to Dutch.
+When I'm at home, then I shall go, but...
+You can say it in Dutch if it's easier.
+You said 50-50 you would vote, right?
+And 50 yes, 50 no.
+So for the no part, why do you think you would not vote?
+I make the time note.
+You don't have the time to do it?
+No, I have the time, but it's not... ...important.
+Okay.
+And also just... Yeah, okay.
+So that's fine, I think.
+And if I pass you this list of parties, if let's say you were to vote from the 50-50, which of the parties would you vote for?
+I think...
+But my voice is not the same as the same.
+It's D66, right?
+Yeah.
+From the other party, so you said D66, if not D66, which other ones would you think about?
+In the last few years I have not followed anything.",False,,True
+205,,,,True,Question not identified during extraction,True
+206,"So my first question is going to be, if the elections were held today, how likely is it that you would vote?
+And if you were to vote, which party would you vote for?","I would vote, yes. VVD.","So my first question is going to be, if the elections were held today, how likely is it that you would vote?
+I would vote, yes.
+And if you were to vote, which party would you vote for?
+VVD.",False,,True
+207,"If there were Tweede Kamer elections today, which party... How likely is it that you would go vote? And if you would vote, which party would you vote for?",Definitely left. SP usually. Could also be Party for the Animals or B1.,"Interviewer: If there were Tweede Kamer elections today, which party... How likely is it that you would go vote?
+Interviewer: Yes, 100 percent.
+Interviewer: Okay.
+Interviewer: And if you would vote, which party would you vote for?
+Respondent: Definitely left.
+Respondent: SP usually.
+Respondent: Could also be Party for the Animals or B1.",False,,True
+208,"Okay, if there was a parliamentary election held today, how likely is it that you would vote? And which party would you vote for or which parties are you considering?","I think it's... 70, 60. I think... GroenLinks, PvdA.","Interviewer: Okay, if there was a parliamentary election held today, how likely is it that you would vote?
+Respondent: I think it's... 70, 60.
+Interviewer: And which party would you vote for or which parties are you considering?
+Interviewer: Here's a list.
+Respondent: I think... GroenLinks, PvdA.",False,,True
+209,"So my first question is going to be, if the elections were held today, how likely is it that you would vote? And if you were to vote, which party would you vote for?","I would vote, yes. VVD.","Interviewer: So my first question is going to be, if the elections were held today, how likely is it that you would vote?
+Respondent: I would vote, yes.
+Interviewer: And if you were to vote, which party would you vote for?
+Respondent: VVD.",False,,True
+210,"So my first question, if there were a general election today, how likely is it that you would vote? And if you would vote, at what time would you vote? And would you also consider other parties?","Yes, then it is quite large. Then I would now vote for year 21. Yes, I would consider the PVV. Yes, not Forum for Democracy.","So my first question, if there were a general election today, how likely is it that you would vote?
+Yes, then it is quite large.
+And if you would vote, at what time would you vote?
+Then I would now vote for year 21.
+And would you also consider other parties?
+Yes, I would consider the PVV.
+Yes, not Forum for Democracy.",False,,True
+211,"If the parliamentary elections were today, what are the chances that you would vote? Yeah, okay, um, and I'll give you this uh list of parties over here. You can hold on to this, yes. From this list of parties, which one do you think you would vote for if you were to go? If I vote, I um, yes. And if you looked at the list, are there any parties that you would consider other than the PBB maybe?","50-50. More to the right, I think. Right. Yes. Do I have to say a party? Maybe one, yes. Maybe a forum or a PFFE. Yeah, the PBB, a forum. A little bit because I think the party leader of the farm is a little bit. I think BBB. Okay, why the BBB? Because it also stands for the people and also for the farm.","If the parliamentary elections were today, what are the chances that you would vote?
+50-50.
+Yeah, okay, um, and I'll give you this uh list of parties over here. You can hold on to this, yes. From this list of parties, which one do you think you would vote for if you were to go? If I vote, I um, yes.
+More to the right, I think.
+Right.
+Yes.
+Do I have to say a party?
+Maybe one, yes.
+Maybe a forum or a PFFE.
+And if you looked at the list, are there any parties that you would consider other than the PBB maybe?
+Yeah, the PBB, a forum.
+A little bit because I think the party leader of the farm is a little bit.
+I think BBB.
+Okay, why the BBB?
+Because it also stands for the people and also for the farm.",True,Uncertain identification of party abbreviations PBB and PFFE; retained original forms.,True
+212,,,,True,Question not identified during extraction,True
+213,"First of all, my question is, if there were parliamentary elections today, how likely is it that you would vote? And if you would vote, for which party? And, let's see, are there any other parties that you have considered?","Yes, I will vote. PVV. No.","Interviewer: First of all, my question is, if there were parliamentary elections today, how likely is it that you would vote?
+Respondent: Yes, I will vote.
+Interviewer: Yes, with certainty.
+Interviewer: And if you would vote, for which party?
+Respondent: PVV.
+Interviewer: PVV.
+Interviewer: And, let's see, are there any other parties that you have considered?
+Respondent: No.",False,,True
+214,"If there was a parliamentary election today, how likely is it that you would vote?
+And which party would you vote for?
+If you could just mention it to me as well.","Yes, Party for the Animals.","Interviewer: If there was a parliamentary election today, how likely is it that you would vote?
+Interviewer: Very much.
+Interviewer: And which party would you vote for?
+Respondent: I already answered it on the...
+Interviewer: If you could just mention it to me as well.
+Respondent: Yes, Party for the Animals.",False,,True
+215,"So I'm going to start by asking you if the parliamentary elections were held today, how likely is it that you would vote?
+And if you were to vote, which party would you choose?
+There's a list of parties over here.
+Okay, why?
+What are the aspects or views that you feel like the party aligns with yours?
+On a scale of 0 to 10, how certain are you in your political choices?
+Okay.
+What are the parts you are unsure about?
+Are there also other parties you're considering?","Probably like a 10.
+I would most likely vote.
+It's probably going to be fooled.
+Because I think the party most overlaps with the things I find most important.
+And if they're also a small party that's not in Parliament, there's also a possibility that they will actually 100% go for all the opinions that they voiced beforehand.
+Climate change, important to make sure that that's actually taken care of to a certain extent.
+Tolerance towards other people with other views or something like that.
+But also European work together in the European Union is also something I think is important and in that case I think they make sure to follow basically what I have the most.
+There's always a chance I can vote for something else, so I would say probably it can change, so I would say 6.5.
+Because there's also other parties that are comparable to a certain extent in what I think.
+And sometimes it's also best to vote strategically.
+And in that case there's always something that can change on that aspect.
+D66 as well.
+And also GroenLinks PvdA, which is now called Progressive Nederland, I think.","Interviewer: So I'm going to start by asking you if the parliamentary elections were held today, how likely is it that you would vote?
+Respondent: Probably like a 10.
+Respondent: I would most likely vote.
+Interviewer: And if you were to vote, which party would you choose?
+Interviewer: There's a list of parties over here.
+Respondent: It's probably going to be fooled.
+Interviewer: Okay, why?
+Respondent: Because I think the party most overlaps with the things I find most important.
+Respondent: And if they're also a small party that's not in Parliament, there's also a possibility that they will actually 100% go for all the opinions that they voiced beforehand.
+Interviewer: What are the aspects or views that you feel like the party aligns with yours?
+Respondent: Climate change, important to make sure that that's actually taken care of to a certain extent.
+Respondent: Tolerance towards other people with other views or something like that.
+Respondent: But also European work together in the European Union is also something I think is important and in that case I think they make sure to follow basically what I have the most.
+Interviewer: On a scale of 0 to 10, how certain are you in your political choices?
+Respondent: There's always a chance I can vote for something else, so I would say probably it can change, so I would say 6.5.
+Interviewer: Okay.
+Interviewer: What are the parts you are unsure about?
+Respondent: Because there's also other parties that are comparable to a certain extent in what I think.
+Respondent: And sometimes it's also best to vote strategically.
+Respondent: And in that case there's always something that can change on that aspect.
+Interviewer: Are there also other parties you're considering?
+Respondent: D66 as well.
+Respondent: And also GroenLinks PvdA, which is now called Progressive Nederland, I think.",False,,True
+216,,,,True,Question not identified during extraction,True
+217,"If there was a parliamentary election held today, how likely is it that you would vote? And which party would you vote for? And is there any other party that you're considering?","I would 100% vote. I would vote for part-time. Maybe buy-in, but I probably wouldn't vote for them because they don't get enough votes to get a seat.","Interviewer: If there was a parliamentary election held today, how likely is it that you would vote?
+Respondent: I would 100% vote.
+Interviewer: And which party would you vote for?
+Respondent: I would vote for part-time.
+Interviewer: And is there any other party that you're considering?
+Respondent: Maybe buy-in, but I probably wouldn't vote for them because they don't get enough votes to get a seat.",True,"Uncertain transcription of party names ""part-time"" and ""buy-in""; may be misheard party names.",True
+218,"How big is the chance, how certain would you be that you would go vote and why yes or no? And if you would vote, which you apparently do with a nine, which party would you then vote for? And then mainly why that party and what makes that party different from other parties?","I think 90% of yes and the reason for yes is because I think it is important to cast your first vote in the Netherlands and that you should always do that. I also think that you should be informed, so I also see it as a bit of a duty that lies with everyone. But the 10%, why I would not do it, that would actually be a situation where you have no influence. So, well, something happens. You have to go somewhere, you have to go abroad. I say, well. Something in that direction. At that moment. Exactly, that would be the reason. Then I would leave it out, because there are some things more important. But if you simply have time for it, then you must also take it. Well, as I just also said, I haven't read up on it enormously, so... Whether I can say with 100% certainty, I can say no, but in the previous election we voted in the year 2021. I think I would do that again. And that question was also the reason why.","Interviewer: How big is the chance, how certain would you be that you would go vote and why yes or no?
+Respondent: I think 90% of yes and the reason for yes is because I think it is important to cast your first vote in the Netherlands and that you should always do that.
+Respondent: I also think that you should be informed, so I also see it as a bit of a duty that lies with everyone.
+Respondent: But the 10%, why I would not do it, that would actually be a situation where you have no influence.
+Respondent: So, well, something happens.
+Respondent: You have to go somewhere, you have to go abroad.
+Respondent: I say, well.
+Respondent: Something in that direction.
+Respondent: At that moment.
+Respondent: Exactly, that would be the reason.
+Respondent: Then I would leave it out, because there are some things more important.
+Respondent: But if you simply have time for it, then you must also take it.
+Interviewer: Yes, okay, clear, clear.
+Interviewer: And if you would vote, which you apparently do with a nine, which party would you then vote for?
+Interviewer: And then mainly why that party and what makes that party different from other parties?
+Respondent: Well, as I just also said, I haven't read up on it enormously, so...
+Respondent: Whether I can say with 100% certainty, I can say no, but in the previous election we voted in the year 2021.
+Respondent: I think I would do that again.
+Respondent: And that question was also the reason why.",False,,True
+219,"With that in mind, do you have an idea what would you actually vote for? Let's say a favorite party or a favorite direction in that sense. More on the left.","Yeah, I did vote for what I could vote for in March. Generally somewhere on the left.","With that in mind, do you have an idea what would you actually vote for?
+Yeah, I did vote for what I could vote for in March.
+Let's say a favorite party or a favorite direction in that sense.
+Generally somewhere on the left.
+More on the left.",False,,True
+220,,,,True,Question not identified during extraction,True
+221,,,,True,Question not identified during extraction,True
+222,,,,True,Question not identified during extraction,True
+223,,,,True,Question not identified during extraction,True
+224,"If there were Dutch parliamentary elections today, how likely is it that you would vote?
+And which party would you vote for, do you know that?","70 percent.
+Party for the Animals.
+Party for the Animals.","If there were Dutch parliamentary elections today, how likely is it that you would vote?
+70 percent.
+Okay.
+And which party would you vote for, do you know that?
+Party for the Animals.
+Party for the Animals.",False,,True
+225,"If there will be a parliamentary election today, how likely will you vote? How many percent? Which one would you like to choose? Is there any other parties you also consider?","Most likely. 100%. GroenLinks speak on the app. Well I actually voted on Partij voor de Dieren because I think, well also because they were the highest on my list and also because I think it's really important to get the Netherlands a little bit more left, personally a little bit more progressive, so that's also one that I considered.","Interviewer: If there will be a parliamentary election today, how likely will you vote?
+Respondent: Most likely.
+Interviewer: How many percent?
+Respondent: 100%.
+Interviewer: Which one would you like to choose?
+Respondent: GroenLinks speak on the app.
+Interviewer: What's the most important reason for you?
+Respondent: So for me I think climate is very important and that social like social parties so everyone has a chance to have a chance to earn as much money as they can because I don't think it's very good how it is right now that there's a lot of rich people and there's a lot of difference in the rich and the poor ones.
+Interviewer: Sorry, I got a little bit distracted.
+Respondent: So that's for me very important.
+Interviewer: And is there any party that represents you very well?
+Interviewer: Sorry?
+Interviewer: Is there any party that represents you very well?
+Interviewer: Oh!
+Respondent: Do you mean a party?
+Respondent: Yes.
+Respondent: Oh, so this one?
+Respondent: Yes.
+Respondent: Yeah, so I think they do.
+Interviewer: Because some people feel like, I vote for this, but I don't think it's 100%.
+Respondent: Yeah, of course.
+Respondent: I do agree that there are probably a few things where I don't think for me that's really important.
+Respondent: I cannot say what it is, but...
+Respondent: you can never totally agree with the party.
+Respondent: So there's always things for me that I think, well, that's not really important to me.
+Interviewer: Then how certain you are for this choice?
+Respondent: Well, normally I just do the Stemwijzer.
+Respondent: So the quiz and the quiz, well, yeah, the questions.
+Respondent: And I think for me that works really well.
+Respondent: And then I can look through the ideas of the party to see if it matches my ideas and yeah if there's a lot of similarities I will most likely choose the party.
+Interviewer: Is there any other parties you also consider?
+Respondent: Well I actually voted on Partij voor de Dieren because I think, well also because they were the highest on my list and also because I think it's really important to get the Netherlands a little bit more left, personally a little bit more progressive, so that's also one that I considered.",False,,True
+226,"So if there will be a parliamentary election today, how likely will we vote? And which party you would choose? And how certain are you in this course? Like you're not considering any other ones?","Oh, I'll always vote. 100%? 100%, yes. Party for the Animals. Yeah. Ask why? Because it's a social left-sided party, which includes everyone, everybody who comes up for all the rights of all the people. And I think that's really important, that everyone feels welcome in Holland. They want to be. Oh, 100%. Yeah, yeah, not a doubt. Yes? Yeah, yeah, yeah. No, I'm quite steady with this one.","Interviewer: So if there will be a parliamentary election today, how likely will we vote?
+Respondent: Oh, I'll always vote.
+Respondent: 100%?
+Respondent: 100%, yes.
+Interviewer: And which party you would choose?
+Respondent: Party for the Animals.
+Respondent: Yeah.
+Respondent: Ask why?
+Respondent: Because it's a social left-sided party, which includes everyone, everybody who comes up for all the rights of all the people.
+Respondent: And I think that's really important, that everyone feels welcome in Holland.
+Respondent: They want to be.
+Interviewer: And how certain are you in this course?
+Respondent: Oh, 100%.
+Respondent: Yeah, yeah, not a doubt.
+Respondent: Yes?
+Respondent: Yeah, yeah, yeah.
+Interviewer: Like you're not considering any other ones?
+Respondent: No, I'm quite steady with this one.",False,,True
+227,"The first question is, if there were Dutch general elections today, how big is the chance that you would vote? And if you would vote, which party would you vote for?","Very large, I think I would actually definitely vote, no doubt.
+Well, I am actually anyway on the left side, so I would say now progressive Netherlands is good left PvdA.
+But I have to say that I would also consider maybe the Party for the Animals or other left‑progressive parties.
+But actually every election I doubt that and I end up back on GroenLinks, PvdA.
+So I think that.","The first question is, if there were Dutch general elections today, how big is the chance that you would vote?
+Very large, I think I would actually definitely vote, no doubt.
+And if you would vote, which party would you vote for?
+Well, I am actually anyway on the left side, so I would say now progressive Netherlands is good left PvdA.
+But I have to say that I would also consider maybe the Party for the Animals or other left‑progressive parties.
+But actually every election I doubt that and I end up back on GroenLinks, PvdA.
+So I think that.",False,,True
+228,"Okay, so if there will be a parliamentary election today, how likely will you vote? So like 100%? And which party will you vote for?","For sure, I never don't vote, I always vote. 100%, yeah. I would likely vote for Bayern if they're participating again, because last time they didn't.","Okay, so if there will be a parliamentary election today, how likely will you vote? For sure, I never don't vote, I always vote. So like 100%? 100%, yeah. And which party will you vote for? I would likely vote for Bayern if they're participating again, because last time they didn't.",False,,True
+229,,,,True,Question not identified during extraction,True
+230,,,,True,Question not identified during extraction,True
+231,"Okay, so if there will be a parliamentary election today, how likely will you vote? And which party would you choose? And is there any other parties you are also considering?","Yes, 100%. I would vote for Vrouw or Hoenigspatria. That would be most likely also left progressive, which would be maybe Bayein or Partij voor de Dieren.","Interviewer: Okay, so if there will be a parliamentary election today, how likely will you vote?
+Interviewer: 10 out of 10.
+Interviewer: 100%?
+Respondent: Yes, 100%.
+Interviewer: And which party would you choose?
+Respondent: I would vote for Vrouw or Hoenigspatria.
+Interviewer: And is there any other parties you are also considering?
+Respondent: That would be most likely also left progressive, which would be maybe Bayein or Partij voor de Dieren.",False,,True
+232,"If there were Dutch parliamentary elections today, how likely would you be to vote? And do you also know which party? Not exactly, but which side. Which side is that then? And which party would you probably vote for?","Yes, 100%. Left. Party for the Animals.","Interviewer: If there were Dutch parliamentary elections today, how likely would you be to vote?
+Respondent: Yes, 100%.
+Interviewer: And do you also know which party?
+Interviewer: Not exactly, but which side.
+Interviewer: Which side is that then?
+Respondent: Left.
+Interviewer: And which party would you probably vote for?
+Respondent: Party for the Animals.",False,,True
+233,"If there were parliamentary elections today, how likely is it that you would vote? And if you vote, which party would you vote for?","100 percent. 10 out of 10. I think I would be torn between GroenLinks PvdA, so progressive Netherlands, or D66.","If there were parliamentary elections today, how likely is it that you would vote? 100 percent. 10 out of 10. And if you vote, which party would you vote for? I think I would be torn between GroenLinks PvdA, so progressive Netherlands, or D66.",False,,True
+234,"So, I don't know how to say it in Dutch, but if there will be an election today, how likely will you vote? And which party you will vote for? Are you still considering any other party or this is your only choice?","The SGP. It's my only choice, yeah.","Interviewer: So, I don't know how to say it in Dutch, but if there will be an election today, how likely will you vote?
+Interviewer: And which party you will vote for?
+Respondent: The SGP.
+Interviewer: Are you still considering any other party or this is your only choice?
+Respondent: It's my only choice, yeah.",False,,True
+235,,,,True,Question not identified during extraction,True
+236,"If there were fourth Chamber elections today, how big is the chance that you would then vote?
+Do you also know which party?","Very large, 100 percent.
+Yes, CDA.","If there were fourth Chamber elections today, how big is the chance that you would then vote?
+Very large, 100 percent.
+Do you also know which party?
+Yes, CDA.",False,,True
+237,"If today were the House of Representatives elections, how big is the chance that you would go vote? And which party would you vote for?",,"If today were the House of Representatives elections, how big is the chance that you would go vote?
+And which party would you vote for?",False,,True
+238,"If there were now parliamentary elections, would you go vote?
+Do you know which party you would vote for?","Yes, certainly.
+I think with D66.","Interviewer: If there were now parliamentary elections, would you go vote?
+Respondent: Yes, certainly.
+Interviewer: Do you know which party you would vote for?
+Respondent: I think with D66.",False,,True
+239,,,,True,Question not identified during extraction,True
+240,,,,True,Question not identified during extraction,True
+241,,,,True,Question not identified during extraction,True
+242,,,,True,Question not identified during extraction,True
+243,"If there were Dutch parliamentary elections today, would you vote? And are there perhaps other parties that you have considered?","Yes, I would vote then. Well, I can say that last time I have naar bijeengekeken, but then the chance that they would win a seat was also small and I think that in the end I am more of an animal lover.","Interviewer: If there were Dutch parliamentary elections today, would you vote?
+Respondent: Yes, I would vote then.
+Interviewer: And are there perhaps other parties that you have considered?
+Respondent: Well, I can say that last time I have naar bijeengekeken, but then the chance that they would win a seat was also small and I think that in the end I am more of an animal lover.",False,,True
+244,,,,True,Question not identified during extraction,True
+245,"If there were general elections today, how likely is it that you would vote?
+And if you would vote, which party would you vote for?","Not very large.
+Then I would vote for the PVV, I think.","Interviewer: If there were general elections today, how likely is it that you would vote?
+Respondent: Not very large.
+Interviewer: And if you would vote, which party would you vote for?
+Respondent: Then I would vote for the PVV, I think.",False,,True
+246,"If there were elections today, would you go vote? Which party would you vote for? Are there any other parties you have considered or would consider?","I think so, yes. Then for GroenLinks BVDA. Yes, I have through Kieskompassen made, Party for the Animals, through Verwogen. Do you have a cheat sheet with all parties? Yes, I would. For the rest not really actually.","Interviewer: If there were elections today, would you go vote?
+Respondent: I think so, yes.
+Interviewer: Which party would you vote for?
+Respondent: Then for GroenLinks BVDA.
+Interviewer: And what is the main reason you would vote for GroenLinks BVDA?
+Respondent: Well mainly I think if there were elections now just based on multiple choices.
+Respondent: But mainly because they deal with the environment and social issues.
+Respondent: So standing up for minorities and for disadvantaged people.
+Interviewer: Are there any other parties you have considered or would consider?
+Respondent: Yes, I have through Kieskompassen made, Party for the Animals, through Verwogen.
+Respondent: Do you have a cheat sheet with all parties?
+Respondent: Yes, I would.
+Respondent: For the rest not really actually.",False,,True
+247,,,,True,Question not identified during extraction,True
+248,,,,True,Question not identified during extraction,True
+249,"If there were general elections today, how likely are you to vote? And for which party?",I would hundred percent go vote. It is a civil enlightened month. CDA.,"Interviewer: If there were general elections today, how likely are you to vote?
+Respondent: I would hundred percent go vote.
+Respondent: It is a civil enlightened month.
+Interviewer: And for which party?
+Respondent: CDA.",False,,True
+250,"If there were elections today, would you go vote? What would you vote for? Are there also other parties that you have considered or would consider?",,"If there were elections today, would you go vote? What would you vote for? Are there also other parties that you have considered or would consider?",False,,True
+251,,,,True,Question not identified during extraction,True
+252,"If there were general elections today, how likely is it that you would vote? And which party would you vote for?",One hundred percent. For D66.,"Interviewer: If there were general elections today, how likely is it that you would vote?
+Respondent: One hundred percent.
+Interviewer: And which party would you vote for?
+Respondent: For D66.",False,,True
+253,"So if there were two parliamentary elections today, would you go voting? What would you vote?",ChristenUnie.,"Interviewer: So if there were two parliamentary elections today, would you go voting?
+Respondent: I know where I get them from.
+Interviewer: If they were tomorrow.
+Interviewer: What would you vote?
+Respondent: ChristenUnie.",False,,True
+254,,,,True,Question not identified during extraction,True
+255,,,,True,Question not identified during extraction,True
+256,"If there were an election today, how big is the chance that you would vote?
+And what makes it matter to you whether you do or do not vote?
+Then the question is, which parties would you at least think about?
+Is that applicable or are you absolutely certain to cast a blank vote?
+Or are there parties that at least come close?","Yes, the chance is therefore nine out of ten that I would go vote.
+Because I do think you should go vote, but...
+I would therefore cast a blank vote because I don't feel any of the parties really represent me.
+I actually find them all a bit disappointing.
+Well, in the past I have voted a number of times for the VVD.
+Because, yes, I have always been for the idea that everyone should sort of top their own little bean.
+And not too much for the idea that the state should regulate everything for everyone.
+But, yes, I don't think they have lived up to what they once stood for in the past.
+So I wouldn't quickly vote for them again now.
+Other parties that I have voted for, well, I actually don't know where I...
+have voted for anything else further.
+Maybe I have once voted for the CDA.
+Also with that same consideration.","Interviewer: If there were an election today, how big is the chance that you would vote?
+Interviewer: And what makes it matter to you whether you do or do not vote?
+Respondent: Yes, the chance is therefore nine out of ten that I would go vote.
+Respondent: Because I do think you should go vote, but...
+Respondent: I would therefore cast a blank vote because I don't feel any of the parties really represent me.
+Respondent: I actually find them all a bit disappointing.
+Interviewer: Then the question is, which parties would you at least think about?
+Interviewer: Is that applicable or are you absolutely certain to cast a blank vote?
+Interviewer: Or are there parties that at least come close?
+Respondent: Well, in the past I have voted a number of times for the VVD.
+Respondent: Because, yes, I have always been for the idea that everyone should sort of top their own little bean.
+Respondent: And not too much for the idea that the state should regulate everything for everyone.
+Respondent: But, yes, I don't think they have lived up to what they once stood for in the past.
+Respondent: So I wouldn't quickly vote for them again now.
+Respondent: Other parties that I have voted for, well, I actually don't know where I...
+Respondent: have voted for anything else further.
+Respondent: Maybe I have once voted for the CDA.
+Respondent: Also with that same consideration.",False,,True
+257,"Suppose there were second chamber elections today, what would you vote for? Would you also go vote?",SP. Yes.,"Suppose there were second chamber elections today, what would you vote for?
+SP.
+Would you also go vote?
+Yes.",False,,True
+258,"The first two questions were indeed a survey, but if you today were the second parliamentary election, how large is the chance that you would vote? And if you would vote, with which party would you vote?","Oh, I filled that in there, 100 percent. I also filled that in.","Interviewer: The first two questions were indeed a survey, but if you today were the second parliamentary election, how large is the chance that you would vote?
+Respondent: Oh, I filled that in there, 100 percent.
+Interviewer: And if you would vote, with which party would you vote?
+Respondent: I also filled that in.",False,,True
+259,,,,True,Question not identified during extraction,True
+260,"If there was a parliamentary election held today, how likely is it that you would vote? And what party would you vote for?","Very likely, I will go. Here's the list. The SP party, the Socialist Party.","If there was a parliamentary election held today, how likely is it that you would vote?
+Very likely, I will go.
+And what party would you vote for?
+Here’s the list.
+The SP party, the Socialist Party.",False,,True
+261,,,,True,Question not identified during extraction,True
+262,"If there was a parliamentary election held today, how likely is it that you would vote?
+But if you would consider voting, even at 50%, were you considering any parties?
+And why do you choose SP in general?","How likely is it that I vote today?
+Like...
+Not sure at all but it's like maybe 50-50 because I'm not sure if there are a lot of changes going on like how people prefer to change something they want but yeah and the perspective of mine I don't see a lot of changes so
+Maybe I...
+I vote, but... You think it doesn't make a difference?
+Yeah, it doesn't make any difference.
+Not a lot.
+Yeah, I always prefer this SP.
+Mm-hmm.
+maybe if I do another research I prefer like the part of the the animals maybe because I also like animals yeah yeah if I had another choice and maybe just think a little more deeper then I would
+I prefer this one for the animals.
+If I'm honest, I don't know a lot of SP anymore, but I always followed on SP, but I didn't know why.
+Yeah, that's okay.
+I forgot, I think.","If there was a parliamentary election held today, how likely is it that you would vote?
+How likely is it that I vote today?
+Like...
+Not sure at all but it's like maybe 50-50 because I'm not sure if there are a lot of changes going on like how people prefer to change something they want but yeah and the perspective of mine I don't see a lot of changes so
+Maybe I...
+I vote, but... You think it doesn't make a difference?
+Yeah, it doesn't make any difference.
+Not a lot.
+But if you would consider voting, even at 50%, were you considering any parties?
+Here is a list of you.
+That's easier.
+Yeah, I always prefer this SP.
+Mm-hmm.
+maybe if I do another research I prefer like the part of the the animals maybe because I also like animals yeah yeah if I had another choice and maybe just think a little more deeper then I would
+I prefer this one for the animals.
+And why do you choose SP in general?
+If I'm honest, I don't know a lot of SP anymore, but I always followed on SP, but I didn't know why.
+Yeah, that's okay.
+I forgot, I think.",False,,True
+263,"So, if there will be a parliamentary election today, how likely will you vote? And which party do you think you are gonna choose or you're considering about?",Difficult. Um...,"Interviewer: So, if there will be a parliamentary election today, how likely will you vote?
+Interviewer: Yeah, probably like a vote, if I don't forget it.
+Interviewer: So it's like 100%?
+Interviewer: Yeah, I think so.
+Interviewer: Okay.
+Interviewer: And which party do you think you are gonna choose or you're considering about?
+Respondent: Difficult.
+Respondent: Um...",False,,True
+264,"As a first question, suppose there were elections today, would you go voting?","No, probably not.","As a first question, suppose there were elections today, would you go voting?
+No, probably not.",False,,True
+265,And this is then before you go to vote?,Yes.,And this is then before you go to vote? Yes.,False,,True
+266,"If we were today the Tweede Kamer elections, how big is the klant that you would vote?
+No.
+No.
+Not at all.
+No.
+Okay, like that.
+Or blank.
+Okay, blank.
+Like that, yes.
+If you would vote, would you vote blank?
+Yes.
+And what was the main reason for that klant?","Well, okay, I have in recent years already voted for different parties.
+And you actually see that the same things keep going wrong.
+So the confidence that my vote makes a difference that it gets better in the country, that is where I have confidence.","Interviewer: If we were today the Tweede Kamer elections, how big is the klant that you would vote?
+Interviewer: No.
+Interviewer: No.
+Interviewer: Not at all.
+Interviewer: No.
+Interviewer: Okay, like that.
+Interviewer: Or blank.
+Interviewer: Okay, blank.
+Interviewer: Like that, yes.
+Interviewer: If you would vote, would you vote blank?
+Interviewer: Yes.
+Interviewer: And what was the main reason for that klant?
+Respondent: Well, okay, I have in recent years already voted for different parties.
+Respondent: And you actually see that the same things keep going wrong.
+Respondent: So the confidence that my vote makes a difference that it gets better in the country, that is where I have confidence.",False,,True
+267,"Interviewer: If there were a parliamentary election today, how likely would you experience?
+Interviewer: How many percent?
+Interviewer: 100.
+Interviewer: And which party would you experience?
+Interviewer: Party for the Animals.
+Interviewer: So that is really important for us.
+Interviewer: Is there also other parties that you also considering?","Respondent: Yes, I think that...
+Respondent: I think that...
+Respondent: Nature and animals.
+Respondent: And me and my whole family also.
+Respondent: For the...
+Respondent: I knew everything about them and I liked for GroenLinks.","Interviewer: If there were a parliamentary election today, how likely would you experience?
+Interviewer: How many percent?
+Interviewer: 100.
+Interviewer: And which party would you experience?
+Interviewer: Party for the Animals.
+Respondent: Yes, I think that...
+Respondent: I think that...
+Respondent: Nature and animals.
+Respondent: And me and my whole family also.
+Interviewer: So that is really important for us.
+Interviewer: Is there also other parties that you also considering?
+Respondent: For the...
+Respondent: I knew everything about them and I liked for GroenLinks.",False,,True
+268,"So, if there will be a parliamentary election today, how likely we'll vote?
+And which party you're considering?","I will need some time to research what I'm going to vote on, but I will vote, that's 100%.
+Probably vote, the same one I voted before.","Interviewer: So, if there will be a parliamentary election today, how likely we'll vote?
+Respondent: I will need some time to research what I'm going to vote on, but I will vote, that's 100%.
+Interviewer: And which party you're considering?
+Respondent: Probably vote, the same one I voted before.",False,,True
+269,"If there was a parliamentary election held today, how likely is it that you would vote?
+But if you were considering any parties, which ones would you consider?","Most unlikely.
+I would consider to vote for DENK because I know that the party for DENK is with Palestine and I 1000 million percent support anything that has to do with Palestine.","If there was a parliamentary election held today, how likely is it that you would vote?
+
+Most unlikely.
+
+But if you were considering any parties, which ones would you consider?
+
+I would consider to vote for DENK because I know that the party for DENK is with Palestine and I 1000 million percent support anything that has to do with Palestine.",False,,True
+270,"Suppose there were elections today, would you go vote? What would you vote for? Have you also considered other parties?",I have considered the Party for the Animals again.,"Suppose there were elections today, would you go vote?
+Yes.
+What would you vote for?
+PVV.
+Why PVV?
+I think he stands up for what he says.
+And he also does not let himself be intimidated by others to say ""yes, I will agree"", because I want to be in the plus.
+Those are, for me, the most important themes.
+Where he over the cabinet not to fall for the plate.
+You have made a promise to the voter and you must fulfill it.
+And not if others just start to turn there.
+I don't like that.
+Have you also considered other parties?
+I have considered the Party for the Animals again.",False,,True
+271,"First, if we had a general election today, how likely are you to vote? And which party would you vote for?",100 percent. I don't know yet.,"Interviewer: First, if we had a general election today, how likely are you to vote?
+Respondent: 100 percent.
+Interviewer: 100 percent.
+Interviewer: And which party would you vote for?
+Respondent: I don't know yet.
+Interviewer: You don't know?
+Interviewer: No, I just asked that a moment ago.
+Interviewer: Okay, you don't know.
+Interviewer: No.",False,,True
+272,,,,True,Question not identified during extraction,True
+273,,,,True,Question not identified during extraction,True
+274,,,,True,Question not identified during extraction,True
+275,,,,True,Question not identified during extraction,True
