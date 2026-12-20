@@ -1,0 +1,15 @@
+model,label,total_b,alternative_b,status,source,alternative_source,note
+Kimi-K2.6,Kimi K2.6,1000,,published,https://huggingface.co/moonshotai/Kimi-K2.6,,Total parameters
+Kimi-K3.1-Pro,Kimi K3.1 Pro,2800,,published,https://huggingface.co/moonshotai/Kimi-K3.1-Pro,,Total parameters
+grok-4-1-fast-reasoning,Grok 4.1 Fast,500,400,estimated,https://aibenchy.com/model/x-ai-grok-4-1-fast-medium/,https://flowdot.ai/environmental-impact,Conflicting third-party estimates with limited methodological detail
+grok-4-20-reasoning,Grok 4.20,500,,estimated,https://engineered.at/articles/anthropic-and-xai-model-parameter-counts,,Reported public statement about the base model
+grok-4.6,Grok 4.6,1500,,estimated,https://www.datacamp.com/blog/grok-4-6,https://decrypt.co/378824/xai-launches-grok-4-78,Reported figure without a published architecture
+grok-4.7,Grok 4.7,2100,,estimated,https://decrypt.co/378824/xai-launches-grok-4-78,https://felloai.com/grok-4-7/,Reported figure without a published architecture
+Ministral-3B,Ministral 3B,3,,published,https://docs.mistral.ai/models/ministral-3b-24-1,,Original 2024 deployment
+mistral-small-2503,Mistral Small 3.1,24,,published,https://docs.mistral.ai/resources/release-notes/2025-03-17-mistral-small-3-1-release,,March 2025 release
+mistral-medium-3-5,Mistral Medium 3.5,128,,published,https://docs.mistral.ai/models/model-cards/mistral-medium-3-5-26-04,,Total parameters
+Mistral-Large-3,Mistral Large 3,675,,published,https://docs.mistral.ai/models/mistral-large-3-25-12,,Model card gives 675B
+mistral-large-4-latest,Mistral Large 4,1050,,published,https://docs.mistral.ai/models/mistral-large-4-0,,Version 4.0. Recheck if the alias changes
+gpt-6.2-astra,GPT-6.2 Astra,2000,,estimated,https://aibenchy.com/model/openai-gpt-6-2-astra-medium/,,Low confidence. Family proxy only. No verified model-specific count
+gpt-5.6-sol,GPT-5.6 Sol,3100,,estimated,https://github.com/anpaure/frontier-model-sizes/blob/main/README.md,,Indirect benchmark-based estimate of total parameter scale
+gpt-oss-120b,GPT-OSS-120B,117,,published,https://openai.com/index/introducing-gpt-oss/,,117B total and 5.1B active per token
