@@ -22,8 +22,8 @@ def main():
     load_dotenv(micro.parent / ".env")
     os.environ.setdefault("MPLBACKEND", "Agg")
     os.environ.setdefault("PYTHONDONTWRITEBYTECODE", "1")
-    # Keep PDF metadata stable when regenerating figures.
-    os.environ.setdefault("SOURCE_DATE_EPOCH", "0")
+    # Use 2000-01-01 UTC for repeatable PDF and ZIP metadata. ZIP dates start in 1980.
+    os.environ.setdefault("SOURCE_DATE_EPOCH", "946684800")
     if args.start <= 5 and args.end >= 2:
         for key in ("AZURE_OPENAI_BASE_URL", "AZURE_OPENAI_API_KEY"):
             if not os.getenv(key):
