@@ -126,6 +126,15 @@ Each nonempty respondent text becomes one vector using `embed-v-4-0`, including 
 
 ### 04 · Sequential interviews across models
 
+Run the live compatibility check from the repository root with the Azure credentials above. It uses a fictional profile, two scheduled questions and both survey rounds. It incurs API charges, writes no study outputs and exits with a nonzero status if any model fails. By default it checks every deployment in [model_sizes.csv](scripts/07_auxiliary/model_sizes.csv). Pass space-separated deployment names to test a subset.
+
+```bash
+python micro/scripts/04_auxiliary/check_models.py
+python micro/scripts/04_auxiliary/check_models.py --language English
+```
+
+Set `MICRO_MODELS=all` for all 13 listed respondents in notebook 04 (up to 2,782 interviews), or set a comma-separated list of deployment names. The check and the notebook share [the respondent workflow](scripts/04_auxiliary/respondent.py). For `gpt-6.2-astra` and `gpt-5.6-sol`, both surveys and the interview omit temperature and use the provider default. These rows have a blank temperature in `interviews.csv`.
+
 Use [notebook 04](scripts/04_simulate_interview.ipynb) to set `models`. The defaults are `gpt-oss-120b`, `grok-4-1-fast-reasoning` and `mistral-small-2503` at respondent temperature 0.7. Both `limit` and `n_interviews` default to `None`. Each model gets the same set of matched profiles. Check `run_status.csv` for missing interviews. Failed participants are never restarted automatically.
 
 The corrected audio code ends in the interview date in DDMMYYYY format. The previous election is the [Dutch parliamentary election of 29 October 2025](https://www.kiesraad.nl/actueel/nieuws/2025/11/7/kiesraad-uitslag-tweede-kamerverkiezing-betrouwbaar). The hypothetical election takes place on the interview date. The model receives no human turnout intention or current party choice.
@@ -190,7 +199,6 @@ Both untitled figures go to `output_plots/<run_id>/`. Their 468-point width, Lat
 | `grok-4-20-reasoning` | 500 | [Engineered](https://engineered.at/articles/anthropic-and-xai-model-parameter-counts) | Estimated |
 | `grok-4.6` | 1500 | [DataCamp](https://www.datacamp.com/blog/grok-4-6) | Estimated |
 | `grok-4.7` | 2100 | [Decrypt](https://decrypt.co/378824/xai-launches-grok-4-78) | Estimated |
-| `Ministral-3B` | 3 | [Mistral](https://docs.mistral.ai/models/ministral-3b-24-1) | Published |
 | `mistral-small-2503` | 24 | [Mistral](https://docs.mistral.ai/resources/release-notes/2025-03-17-mistral-small-3-1-release) | Published |
 | `mistral-medium-3-5` | 128 | [Mistral](https://docs.mistral.ai/models/model-cards/mistral-medium-3-5-26-04) | Published |
 | `Mistral-Large-3` | 675 | [Mistral](https://docs.mistral.ai/models/mistral-large-3-25-12) | Published |

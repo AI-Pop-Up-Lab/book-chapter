@@ -322,6 +322,13 @@ def simulate_interview(context, questions, reply, decide, rephrase, *, identify)
     return turns
 
 
+def respondent_temperature(model, requested):
+    """These Azure deployments only accept the provider default."""
+    if model.lower() in {"gpt-6.2-astra", "gpt-5.6-sol"}:
+        return None
+    return requested
+
+
 def chat_reply(client, model, *, temperature=0.7):
     """Read the respondent's spoken answer from the final plain-text response."""
     options = {} if temperature is None else {"temperature": temperature}

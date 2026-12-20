@@ -62,6 +62,10 @@ def human_surveys(path, prepared):
     return result
 
 
+def survey_format(model):
+    return "json_object" if model.lower() == "mistral-small-2503" else "json_schema"
+
+
 def survey_reply(client, model, temperature):
     """Require one valid selection. The Other party option allows a write-in."""
     def ask(history, item, choices):
@@ -78,7 +82,7 @@ def survey_reply(client, model, temperature):
         options = {} if temperature is None else {"temperature": temperature}
         # Azure Mistral Small 2503 supports JSON objects but cannot enforce
         # a schema. Put the format in the system message, leaving the item intact.
-        json_mode = model.lower() == "mistral-small-2503"
+        json_mode = survey_format(model) == "json_object"
         if json_mode:
             response_format = {"type": "json_object"}
             instruction = 'Return only a JSON object with "choice" as an exact listed string, including numbers as strings.'
