@@ -36,12 +36,13 @@ def agreement_plot(data, labels, destination, *, model_order, baseline=None, cha
     ticks = MaxNLocator(6, steps=[1, 2, 2.5, 5, 10]).tick_values(lo - pad, hi + pad)
 
     # Work in PDF points so adding models increases the height, not the width.
-    row_height = 30 if change else 39
-    height = len(models) * row_height + 73
+    row_height = 30 if change else 26
+    margins = 73 if change else 91
+    height = len(models) * row_height + margins
     fig = plt.figure(figsize=(468 / 72, height / 72))
     for panel, (item, question, scale) in enumerate(items):
         ax = fig.add_axes([(85 + 192 * panel) / 468, 36 / height,
-                           137 / 468, (height - 73) / height])
+                           137 / 468, (height - margins) / height])
         ax.set_xticks(ticks)
         ax.set_xlim(lo - pad, hi + pad)
         ax.set_ylim(len(models) - .5, -.5)
@@ -61,6 +62,17 @@ def agreement_plot(data, labels, destination, *, model_order, baseline=None, cha
                 ax.axvspan(past.ci_low, past.ci_high, color=RULE, alpha=.24, lw=0, zorder=0)
             if np.isfinite(past.alpha):
                 ax.axvline(past.alpha, color=INK, lw=1.15, linestyle=":", zorder=1.6)
+                # Keep the annotation inside the panel even for extreme benchmarks.
+                frac = (past.alpha - (lo - pad)) / (hi - lo + 2 * pad)
+                x = np.clip(frac, .20, .84)
+                ax.annotate(f"Past vote  {past.alpha:.3f}", (x, 1), xycoords="axes fraction",
+                            xytext=(0, 15), textcoords="offset points", ha="center",
+                            fontproperties=BOLD, color=INK)
+                if np.isfinite(past.ci_low) and np.isfinite(past.ci_high):
+                    ax.annotate(f"[{past.ci_low:.3f}, {past.ci_high:.3f}]", (x, 1),
+                                xycoords="axes fraction", xytext=(0, 4),
+                                textcoords="offset points", ha="center",
+                                fontproperties=TICK, color=SLATE)
         symbol = r"$\Delta\alpha$" if change else r"$\alpha$"
         ax.set_xlabel(f"{question} ({scale} {symbol})", fontproperties=SANS, color=INK)
         # Position the numeric columns outside the plot, aligned with the dots.

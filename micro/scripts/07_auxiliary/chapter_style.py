@@ -87,29 +87,35 @@ def pca_legend(fig, entries, *, rect=None):
 
 
 def language_table(fig, rect, colour, entries):
-    """Display the human count and ranked model estimates for one language."""
+    """Fit the ranked estimates beside the shared projection at chapter width."""
     table = fig.add_axes(rect)
     table.set_axis_off()
-    table.set_xlim(0, 224)
-    table.set_ylim(len(entries) + .6, -2.6)
-    table.axhline(-2.45, color=colour, lw=1.5)
-    table.plot([1, 8, 15], [-1.55] * 3, color=INK, lw=1.45, marker="o",
-               markevery=[1], markersize=5.5)
-    table.text(19, -1.55, entries[0][0], color=INK, fontproperties=BOLD, va="center")
-    table.text(222, -1.55, f"{entries[0][1]} interviews", color=colour,
-               fontproperties=SMALL, ha="right", va="center")
-    for x, name, align in [(17, "Model", "left"), (107, "n", "right"),
-                           (147, "MNAD", "right"), (222, "95% CI", "right")]:
-        table.text(x, -.15, name, ha=align, va="center", color=SLATE, fontproperties=SMALL)
+    table.set_xlim(0, 140)
+    table.set_ylim(len(entries) - .4, -2.6)
+    body = latin_modern("lmsans8-regular.otf", 6.6)
+    heading = latin_modern("lmsans10-bold.otf", 8)
+    table.axhline(-2.45, color=colour, lw=1.2)
+    table.plot([1, 5, 9], [-1.55] * 3, color=INK, lw=1, marker="o",
+               markevery=[1], markersize=4)
+    table.text(11, -1.55, entries[0][0], color=INK, fontproperties=heading, va="center")
+    table.text(139, -1.55, f"n = {entries[0][1]}", color=colour,
+               fontproperties=heading, ha="right", va="center")
+    for x, name, align in [(10, "Model", "left"), (73, "n", "right"),
+                           (96, "MNAD", "right"), (139, "95% CI", "right")]:
+        table.text(x, -.15, name, ha=align, va="center", color=SLATE, fontproperties=body)
     table.axhline(.5, color=RULE, lw=.5)
+
+    def number(value):
+        return f"{value:.4f}".removeprefix("0")
+
     for i, (name, count, estimate, style) in enumerate(entries[1:], 1):
         if i % 2:
-            table.axhspan(i - .5, i + .5, color=colour, alpha=.05, lw=0)
-        table.plot([1, 8, 15], [i] * 3, color=colour, lw=.7, linestyle=style[2],
-                   marker=style[1], markevery=[1], markersize=4)
-        table.text(17, i, name, fontproperties=SMALL, color=INK, va="center")
+            table.axhspan(i - .5, i + .5, color=colour, alpha=.06, lw=0)
+        table.plot([1, 5, 9], [i] * 3, color=colour, lw=.6, linestyle=style[2],
+                   marker=style[1], markevery=[1], markersize=3.5)
+        table.text(10, i, name.replace("Mistral Medium", "Mistral Med."), fontproperties=body, color=INK, va="center")
         low, high = estimate["ci_low"], estimate["ci_high"]
-        interval = f"{low:.4f} – {high:.4f}" if low != "" and high != "" else "—"
-        for x, value in [(107, str(count)), (147, f"{estimate['mnad']:.4f}"), (222, interval)]:
-            table.text(x, i, value, ha="right", va="center", fontproperties=TICK,
-                       color=INK if x == 147 else SLATE)
+        interval = f"{number(low)}–{number(high)}" if low != "" and high != "" else "—"
+        for x, value in [(73, str(count)), (96, number(estimate["mnad"])), (139, interval)]:
+            table.text(x, i, value, ha="right", va="center", fontproperties=body,
+                       color=INK if x == 96 else SLATE)
