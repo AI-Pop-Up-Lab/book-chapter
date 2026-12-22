@@ -106,11 +106,13 @@ The figures below come from run `20261220T161313405735Z`. The two questions lead
 
 ### Did the model choose the same party? · §2.1.1
 
-**Mistral Large 3** had the highest post-interview party agreement (Krippendorff’s α = **0.776**, 145 usable pairs). Repeating the voter’s 2025 choice gave **0.722** across 164 usable voters. The samples differ. Use the paired benchmark table to compare them directly.
+**Mistral Large 3** had the highest observed post-interview party agreement (Krippendorff’s α = **0.794**). Repeating the 2025 vote gave **0.785** for the same 141 people. The paired 95% bootstrap interval for the difference includes zero (−0.0002 to 0.0265).
 
 [![Turnout and party agreement before and after the interview for 13 models, ranked by post-interview party agreement](docs/survey_alpha.png)](docs/survey_alpha.png)
 
-Read across a row. The open circle is the prediction before the interview and the filled square is the prediction after it. Higher α means closer agreement. The dotted line and shaded band show the past-vote benchmark and its 95% interval.
+Read across a row. The open circle is the prediction before the interview and the filled square is the prediction after it. Higher α means closer agreement. Each row’s vertical line shows past-vote agreement and its shaded band shows the 95% bootstrap interval. All three estimates in a row use the same people for that question. The sample can vary across models because some predictions are missing or unusable.
+
+[Compare both rounds with past vote on one page](docs/survey_alpha_vs_past_vote.pdf). Turnout and party choice are ranked separately by post-interview gain over past vote. Each interval shows the paired difference in agreement. Values to the right of zero favour the model.
 
 ### Did it give similar reasons? · §3.1.1
 

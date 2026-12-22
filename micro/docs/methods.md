@@ -90,7 +90,7 @@ Krippendorff’s α equals one minus observed disagreement divided by expected d
 | Turnout | Squared difference on the original 1–10 scale. Expected disagreement is twice the pooled sample variance. | Assign 10 to voters and 1 to nonvoters. Exclude ineligible and unknown cases. A missing party alone does not exclude a voter. |
 | Party | Nominal mismatch. Map languages by option position and normalise case and spaces in write-ins. Preserve blank ballots and abstention as distinct choices. | Repeat the previous party, blank ballot or abstention when known. |
 
-Exclude empty, unknown and refused answers per item. Each round uses every usable pair. Post-minus-pre changes use the same people in both rounds. The displayed past-vote benchmark counts each represented human once. Model-versus-benchmark comparisons require human, past, pre and post answers together.
+Exclude empty, unknown and refused answers per item. For each model and item, keep respondents with usable human, past-vote, pre-interview and post-interview answers. Estimate all three α values and their differences on those same respondents using the same bootstrap draws. Samples can vary across models, so each model has its own past-vote benchmark. Rankings can reflect differences in sample composition.
 
 ### What the intervals cover
 
@@ -106,8 +106,8 @@ All CSVs below live in `output_data/simulations/<run_id>/`. Each figure stem cor
 |---|---|---|
 | `angular_distances.csv`, `mean_angular_distances.csv` | `reasoning_pca_pooled`, `distance_by_model_size` | One distance per completed pair, then means by model |
 | `mean_angular_distances_by_language.csv` | `reasoning_pca`, `reasoning_pca_dutch`, `reasoning_pca_english`, `distance_by_model_size_by_language` | Rank by unrounded MNAD within interview language |
-| `survey_alpha.csv`, `survey_alpha_past_vote.csv` | `survey_alpha`, `survey_alpha_by_size` | Post-interview party α determines row order. The size panels use a log scale. |
-| `survey_alpha_changes.csv` | `survey_alpha_changes` | Same order. Positive values mean improved agreement on paired observations. |
-| `survey_alpha_vs_past_vote.csv` | CSV only | Paired comparison with the past-vote predictor |
+| `survey_alpha.csv`, `survey_alpha_past_vote.csv` | `survey_alpha`, `survey_alpha_by_size`, `survey_alpha_by_cutoff` | Post-interview party α determines row order. The size panels use a log scale. |
+| `survey_alpha_changes.csv` | `survey_alpha_changes` | Same order. Positive values mean improved agreement on paired observations. Each outcome uses its own horizontal scale. |
+| `survey_alpha_vs_past_vote.csv` | `survey_alpha_vs_past_vote`, `survey_alpha_delta_by_cutoff` | Each panel ranks models by post-interview gain over past vote for that outcome. The cutoff plot adds a descriptive natural cubic spline. |
 
 [Parameter counts and sources](../scripts/07_auxiliary/model_sizes.csv) distinguish published sizes from estimates (open symbols). Grok 4.1 Fast uses 500B with an alternative 400B estimate. Astra uses a low-confidence family proxy. Family lines connect observations by size. Tied sizes are offset slightly. These points alone cannot establish a scaling law.

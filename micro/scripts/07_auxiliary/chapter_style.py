@@ -5,6 +5,7 @@ from pathlib import Path
 
 import matplotlib.pyplot as plt
 from matplotlib.font_manager import FontProperties
+from matplotlib.patches import Ellipse
 
 INK = "#191919"
 TEAL = "#205563"
@@ -95,8 +96,15 @@ def language_table(fig, rect, colour, entries):
     body = latin_modern("lmsans8-regular.otf", 6.6)
     heading = latin_modern("lmsans10-bold.otf", 8)
     table.axhline(-2.45, color=colour, lw=1.2)
-    table.plot([1, 5, 9], [-1.55] * 3, color=INK, lw=1, marker="o",
-               markevery=[1], markersize=4)
+    def contour_key(y, style, size, width):
+        colour, marker, line = style
+        # Convert a 7-point circle to the table's unequal column and row units.
+        w, h = fig.get_size_inches() * 72 * rect[2:]
+        table.add_patch(Ellipse((5, y), 7 * 140 / w, 7 * (len(entries) + 2.2) / h,
+                                fill=False, edgecolor=colour, lw=width, linestyle=line))
+        table.plot(5, y, marker=marker, markersize=size, markeredgewidth=0, color=colour)
+
+    contour_key(-1.55, entries[0][3], 4, .9)
     table.text(11, -1.55, entries[0][0], color=INK, fontproperties=heading, va="center")
     table.text(139, -1.55, f"n = {entries[0][1]}", color=colour,
                fontproperties=heading, ha="right", va="center")
@@ -106,13 +114,12 @@ def language_table(fig, rect, colour, entries):
     table.axhline(.5, color=RULE, lw=.5)
 
     def number(value):
-        return f"{value:.4f}".removeprefix("0")
+        return f"{value:.3f}".removeprefix("0")
 
     for i, (name, count, estimate, style) in enumerate(entries[1:], 1):
         if i % 2:
             table.axhspan(i - .5, i + .5, color=colour, alpha=.06, lw=0)
-        table.plot([1, 5, 9], [i] * 3, color=colour, lw=.6, linestyle=style[2],
-                   marker=style[1], markevery=[1], markersize=3.5)
+        contour_key(i, style, 3.5, .6)
         table.text(10, i, name.replace("Mistral Medium", "Mistral Med."), fontproperties=body, color=INK, va="center")
         low, high = estimate["ci_low"], estimate["ci_high"]
         interval = f"{number(low)}–{number(high)}" if low != "" and high != "" else "—"

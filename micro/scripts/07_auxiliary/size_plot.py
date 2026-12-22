@@ -3,19 +3,19 @@
 import numpy as np
 from matplotlib.ticker import NullLocator
 
-from chapter_style import TEAL, GRID, RULE, SLATE, SMALL, BOLD, TICK
+from chapter_style import INK, TEAL, GRID, RULE, SLATE, SMALL, BOLD, TICK
 
 COLOURS = {"Mistral": TEAL, "GPT": "#a34520", "Grok": "#4854a1", "Kimi": "#8a3976"}
 
 
-def model_key(fig, sizes, top):
+def model_key(fig, sizes, top, *, colours=COLOURS):
     """List each family in plotting order. Separate tied points in print space."""
     models = sizes.drop_duplicates("model").copy()
     models["family"] = models.label.str.split(r"[ -]").str[0]
     models = models.sort_values(["total_b", "label"])
     ties = models.groupby("total_b")
     models["offset"] = (ties.cumcount() - (ties.model.transform("size") - 1) / 2) * 10
-    for i, (name, colour) in enumerate(COLOURS.items()):
+    for i, (name, colour) in enumerate(colours.items()):
         group = models[models.family == name]
         if group.empty:
             continue
@@ -33,7 +33,7 @@ def model_key(fig, sizes, top):
     return models
 
 
-def draw_families(ax, rows, value, *, log=False):
+def draw_families(ax, rows, value, *, log=False, colours=COLOURS):
     """Connect observations within each family, keeping the original estimates."""
     if log:
         ax.set_xscale("log")
@@ -53,10 +53,12 @@ def draw_families(ax, rows, value, *, log=False):
     ax.tick_params(length=0, pad=4, colors=SLATE)
     # Convert the visual offsets back through the log or linear x transform.
     for family, group in rows.sort_values(["total_b", "label"]).groupby("family"):
-        colour = COLOURS[family]
+        colour = colours[family]
         xy = ax.transData.transform(np.column_stack([group.total_b, np.zeros(len(group))]))
         xy[:, 0] += group.offset * ax.figure.dpi / 72
         x = ax.transData.inverted().transform(xy)[:, 0]
+        if "alpha_past" in group:
+            ax.plot(x, group.alpha_past, "_", color=INK, ms=7, mew=1.3, zorder=4)
         y = group[value].to_numpy()
         ax.plot(x, y, color=colour, lw=1.35, zorder=2)
         ax.errorbar(x, y, yerr=[y - group.ci_low, group.ci_high - y], fmt="none",

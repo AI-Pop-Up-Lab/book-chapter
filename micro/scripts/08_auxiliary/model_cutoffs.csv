@@ -1,0 +1,14 @@
+model,cutoff,basis,source,additional_source,note
+mistral-small-2503,2023-10-01,prompt,https://huggingface.co/mistralai/Mistral-Small-3.1-24B-Instruct-2503/blob/main/SYSTEM_PROMPT.txt,https://docs.mistral.ai/resources/release-notes/2025-03-17-mistral-small-3-1-release,Knowledge base update in the shipped prompt. Release lag 17 calendar months.
+Mistral-Large-3,2023-10-01,prompt,https://huggingface.co/mistralai/Mistral-Large-3-675B-Instruct-2512/blob/main/SYSTEM_PROMPT.txt,https://docs.mistral.ai/resources/release-notes/2025-12-02-mistral-large-3-and-ministral-3-release,Knowledge base update in the shipped prompt. Release lag 26 calendar months.
+gpt-oss-120b,2024-06-01,provider,https://developers.openai.com/api/docs/models/gpt-oss-120b,https://huggingface.co/openai/gpt-oss-120b/blob/main/chat_template.jinja,OpenAI supplies the day and the template confirms the month.
+mistral-medium-3-5,2024-11-01,prompt,https://huggingface.co/mistralai/Mistral-Medium-3.5-128B/blob/main/SYSTEM_PROMPT.txt,https://docs.mistral.ai/resources/release-notes/2026-04-28-mistral-medium-3-5-release,Knowledge base update in the shipped prompt. Release lag 17 calendar months.
+Kimi-K2.6,2025-04,secondary,https://elit.readthedocs.io/en/latest/models/kimi-k2-6/,https://melious.ai/hub/models/kimi-k2.6,Two catalogs list April. Puter lists January 2025 instead (https://developer.puter.com/ai/moonshotai/kimi-k2.6/). Low confidence.
+mistral-large-4-latest,2025-05,proxy,https://docs.mistral.ai/resources/release-notes/2026-10-06-mistral-large-4-public-preview,https://www.legalforecastbench.org/models/mistral-large-4/,Own imputation for 4.0. Subtract the median release lag of the three prompt rows (17 months) from October 2026. Very low confidence. Recheck if the alias changes.
+grok-4-1-fast-reasoning,2025-07,secondary,https://developer.puter.com/ai/x-ai/grok-4-1-fast-reasoning/,,Puter entry specific to the reasoning variant.
+grok-4-20-reasoning,2025-09-01,secondary,https://openrouter.ai/x-ai/grok-4.20-20260309,https://openrouter.ai/x-ai/grok-4.20,OpenRouter model series estimate applied to the reasoning deployment.
+grok-4.6,2026-02-01,secondary,https://vercel.com/ai-gateway/models/spacexai/grok-4.6,,Vercel AI Gateway reports this date for Grok 4.6.
+gpt-5.6-sol,2026-02-16,provider,https://developers.openai.com/api/docs/models/gpt-5.6-sol,,OpenAI model documentation.
+Kimi-K3.1-Pro,2026-04,proxy,https://huggingface.co/moonshotai/Kimi-K3.1-Pro,https://arxiv.org/pdf/2611.13562#page=22,Assume the K3 base cutoff reported on page 22 carries over to the post-trained K3.1 Pro. Day and timing relative to interviews unknown.
+grok-4.7,2026-05,provider,https://docs.grok.com/developers/grok-4-7,,Provider reports month only.
+gpt-6.2-astra,2026-05-18,provider,https://developers.openai.com/api/docs/models/gpt-6.2-astra,,OpenAI model documentation.
