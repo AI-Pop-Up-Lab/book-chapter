@@ -129,7 +129,9 @@ The curves and violins below show smoothed distributions from 10,000 paired boot
 
 **Agreement by knowledge cutoff.** Points show observed Krippendorff’s α for turnout likelihood (top) and party choice (bottom), before (left) and after (right) the interview. Wider sections of each violin indicate more frequent bootstrap estimates. Black ticks show past-vote agreement for the same respondents. Shading marks the 12 interview days. The horizontal axis expands 2026 to separate recent cutoffs.
 
-[**Agreement relative to past vote by knowledge cutoff**](docs/survey_alpha_delta_by_cutoff_violins.pdf). This companion figure shows the bootstrap distribution of model α minus past-vote α on a continuous calendar axis. Points above the dashed zero line favour the model. Solid curves show descriptive natural cubic spline fits across the 13 models.
+[![Bootstrap violins of model agreement minus past-vote agreement by knowledge cutoff for turnout likelihood and party choice](docs/survey_alpha_delta_by_cutoff_violins.png)](docs/survey_alpha_delta_by_cutoff_violins.pdf)
+
+**Agreement relative to past vote by knowledge cutoff.** Points show model α minus past-vote α for the same respondents before (left) and after (right) the interview. Values above the dashed zero line favour the model. Violins show the paired bootstrap distributions for turnout likelihood (top) and party choice (bottom). Solid curves show descriptive natural cubic spline fits across the 13 models. The horizontal axis uses a continuous calendar scale, with shading marking the 12 interview days.
 
 In both cutoff figures, filled circles mark dates reported by providers or specified in system prompts, open circles mark third-party estimates, and open diamonds mark proxy dates. Kimi K3.1 Pro’s cutoff could fall on either side of the interview period. Nearby points are offset in date order for readability.
 
