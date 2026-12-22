@@ -245,14 +245,17 @@ def agreement_by_cutoff(results, baseline, labels, cutoffs, filenames, destinati
         if not any(a <= date < b for a, b in windows):
             raise ValueError(f"Extend cutoff plot windows to include {date}")
 
+    height = 5.95 if draws is not None else 7.2
     if delta:
         windows = [(windows[0][0], pd.Timestamp("2026-07-01"))]
-        fig, axes = plt.subplots(2, 2, figsize=(468 / 72, 7.2), sharey="row")
+        fig, axes = plt.subplots(2, 2, figsize=(468 / 72, height), sharey="row")
         fig.subplots_adjust(left=.105, right=.98, bottom=.335, top=.87, wspace=.12, hspace=.31)
     else:
-        fig, axes = plt.subplots(2, 4, figsize=(468 / 72, 7.2), sharey="row",
+        fig, axes = plt.subplots(2, 4, figsize=(468 / 72, height), sharey="row",
                                  gridspec_kw={"width_ratios": [1.4, 1, 1.4, 1]})
         fig.subplots_adjust(left=.1, right=.98, bottom=.335, top=.87, wspace=.21, hspace=.31)
+    if draws is not None:
+        fig.subplots_adjust(top=.865 if delta else .9, hspace=.23)
     shade = "#e7bc9f"
     for i, (item, title) in enumerate([("vote_likelihood", "Turnout likelihood (interval)"),
                                       ("vote_today_party", "Party choice (nominal)")]):
@@ -334,10 +337,10 @@ def agreement_by_cutoff(results, baseline, labels, cutoffs, filenames, destinati
         lo, hi = axes[i, 0].get_ylim()
         axes[i, 0].set_ylim(lo, hi + .085 * (hi - lo))
     if delta:
-        fig.text(.54, .943, r"Model $\alpha$ minus past-vote $\alpha$ on matched respondents",
+        fig.text(.54, .935 if draws is not None else .943, r"Model $\alpha$ minus past-vote $\alpha$ on matched respondents",
                  ha="center", fontproperties=SANS, color=INK)
     for x, stage in zip([.312, .774] if delta else [.305, .77], ["Pre-interview", "Post-interview"]):
-        fig.text(x, .9, stage, ha="center", fontproperties=BOLD, color=TEAL)
+        fig.text(x, .93 if draws is not None and not delta else .9, stage, ha="center", fontproperties=BOLD, color=TEAL)
     reference = ([Line2D([], [], color=SLATE, ls="--", label="No difference"),
                   Line2D([], [], color=INK, lw=1.05, label="Natural cubic spline")] if delta else
                  [_past_marker()])
@@ -377,7 +380,8 @@ def paired_advantage(data, labels, destination, *, draws=None):
     """Show the within-draw contrasts for both outcomes at chapter width."""
     rows = data.set_index(["item", "stage", "model"], verify_integrity=True)
     y = np.arange(data.model.nunique())
-    fig = plt.figure(figsize=(468 / 72, (27 * len(y) + 116) / 72))
+    row_height = 20 if draws is not None else 27
+    fig = plt.figure(figsize=(468 / 72, (row_height * len(y) + 116) / 72))
     # Each half has its own model labels, interval chart and numeric column.
     axes = [fig.add_axes([(origin + 73) / 468, .131, 112 / 468, .749])
             for origin in (0, 242)]
@@ -389,7 +393,7 @@ def paired_advantage(data, labels, destination, *, draws=None):
         post = data.loc[(data.item == item) & (data.stage == "post")]
         model_order = post.sort_values(["model_minus_past", "model"],
                                        ascending=[False, True]).model.tolist()
-        ax.text(40/112, 1.064, title, transform=ax.transAxes, ha="center",
+        ax.text(40/112, 1.05 if draws is not None else 1.064, title, transform=ax.transAxes, ha="center",
                 va="bottom", fontproperties=BOLD, color=TEAL)
         for x, label, align in [(-71, "Model", "left"), (152, r"Post $\Delta\alpha$", "right")]:
             ax.text(x/112, 1.012, label, transform=ax.transAxes, ha=align,
