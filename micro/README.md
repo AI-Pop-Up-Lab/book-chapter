@@ -108,11 +108,19 @@ The figures below come from run `20261220T161313405735Z`. The two questions lead
 
 **Mistral Large 3** had the highest observed post-interview party agreement (Krippendorff’s α = **0.794**). Repeating the 2025 vote gave **0.785** for the same 141 people. The paired 95% bootstrap interval for the difference includes zero (−0.0002 to 0.0265).
 
-[![Turnout and party agreement before and after the interview for 13 models, ranked by post-interview party agreement](docs/survey_alpha.png)](docs/survey_alpha.png)
+For each model and question, we compare both predictions and the 2025 vote benchmark on the same respondents. Sample sizes vary because some predictions are missing or unusable. The curves and violins below show smoothed distributions from 10,000 paired bootstrap samples of respondents. Each distribution is scaled to its own peak.
 
-Read across a row. The open circle is the prediction before the interview and the filled square is the prediction after it. Higher α means closer agreement. Each row’s vertical line shows past-vote agreement and its shaded band shows the 95% bootstrap interval. All three estimates in a row use the same people for that question. The sample can vary across models because some predictions are missing or unusable.
+[![Pre- and post-interview distributions of agreement relative to past vote for turnout likelihood and party choice](docs/survey_alpha_vs_past_vote_densities.png)](docs/survey_alpha_vs_past_vote_densities.pdf)
 
-[Compare both rounds with past vote on one page](docs/survey_alpha_vs_past_vote.pdf). Turnout and party choice are ranked separately by post-interview gain over past vote. Each interval shows the paired difference in agreement. Values to the right of zero favour the model.
+**Agreement relative to past vote.** Open circles show pre-interview estimates and filled squares show post-interview estimates. Each point gives the model’s Krippendorff’s α minus the past-vote α. Values to the right of zero favour the model. **Post Δα** gives the filled square’s position relative to zero. The horizontal distance from the circle to the square shows how much agreement changed after the interview. Each panel ranks models by Post Δα and uses its own horizontal scale.
+
+[![Violin plots of turnout and party agreement by model knowledge cutoff before and after the interview](docs/survey_alpha_by_cutoff_violins.png)](docs/survey_alpha_by_cutoff_violins.pdf)
+
+**Agreement by knowledge cutoff.** Points show observed Krippendorff’s α for turnout likelihood (top) and party choice (bottom), before (left) and after (right) the interview. Wider sections of each violin indicate more frequent bootstrap estimates. Black ticks show past-vote agreement for the same respondents. Shading marks the 12 interview days. The horizontal axis expands 2026 to separate recent cutoffs.
+
+[**Agreement relative to past vote by knowledge cutoff**](docs/survey_alpha_delta_by_cutoff_violins.pdf). This companion figure shows the bootstrap distribution of model α minus past-vote α on a continuous calendar axis. Points above the dashed zero line favour the model. Solid curves show descriptive natural cubic spline fits across the 13 models.
+
+In both cutoff figures, filled circles mark dates reported by providers or specified in system prompts, open circles mark third-party estimates, and open diamonds mark proxy dates. Kimi K3.1 Pro’s cutoff could fall on either side of the interview period. Nearby points are offset in date order for readability.
 
 ### Did it give similar reasons? · §3.1.1
 

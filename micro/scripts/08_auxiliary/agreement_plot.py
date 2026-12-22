@@ -1,6 +1,7 @@
 """Paired dot and interval plots for the two survey items in section 2.1.1."""
 
 import matplotlib.pyplot as plt
+from matplotlib.dates import date2num
 from matplotlib.lines import Line2D
 from matplotlib.patches import Patch
 from matplotlib.ticker import MaxNLocator
@@ -200,7 +201,18 @@ def _delta_spline(rows):
     return pd.date_range(start, end, periods=len(grid)), basis(grid) @ coef
 
 
-def agreement_by_cutoff(results, baseline, labels, cutoffs, filenames, destination, *, delta=False):
+def _density(draws):
+    """Gaussian KDE with Scott bandwidth, scaled to a common peak per distribution."""
+    values = draws[np.isfinite(draws)]
+    if len(values) < 2 or np.ptp(values) == 0:
+        return np.array([]), np.array([])
+    bandwidth = values.std(ddof=1) * len(values) ** (-.2)
+    grid = np.linspace(values.min(), values.max(), 160)
+    density = np.array([np.exp(-.5 * ((values - x) / bandwidth)**2).mean() for x in grid])
+    return grid, density / density.max()
+
+
+def agreement_by_cutoff(results, baseline, labels, cutoffs, filenames, destination, *, delta=False, draws=None):
     """Expand 2026 for levels and retain a continuous calendar axis for differences."""
     from pathlib import Path
 
@@ -279,7 +291,7 @@ def agreement_by_cutoff(results, baseline, labels, cutoffs, filenames, destinati
                 days_per_pt = (right - left).days / (ax.get_position().width * fig.get_figwidth() * 72)
                 positions = np.array([(r.date - left).days + (14 if len(r.cutoff) == 7 else 0)
                                       for r in group.itertuples()], dtype=float)
-                gap = 7 * days_per_pt
+                gap = (10 if draws is not None else 7) * days_per_pt
                 for _ in range(30):
                     for n in range(1, len(positions)):
                         shift = max(0, gap - positions[n] + positions[n-1]) / 2
@@ -287,18 +299,30 @@ def agreement_by_cutoff(results, baseline, labels, cutoffs, filenames, destinati
                         positions[n] += shift
                 # Keep the last crowded markers inside the panel at manuscript width.
                 for n in range(len(positions)-1, -1, -1):
-                    edge = (right-left).days - 4*days_per_pt if n == len(positions)-1 else positions[n+1]-gap
+                    margin = (6 if draws is not None else 4) * days_per_pt
+                    edge = (right-left).days - margin if n == len(positions)-1 else positions[n+1]-gap
                     positions[n] = min(positions[n], edge)
                 for row, pos in zip(group.itertuples(), positions):
                     x = left + pd.Timedelta(days=pos)
                     if not delta:
                         ax.plot(x, row.alpha_past, "_", color=INK, ms=7, mew=1.3, zorder=5)
                     y = row.model_minus_past if delta else row.alpha
-                    ax.errorbar(x, y, yerr=[[y-row.ci_low], [row.ci_high-y]],
+                    if draws is None:
+                        errors = [[y-row.ci_low], [row.ci_high-y]]
+                        top = row.ci_high
+                    else:
+                        grid, density = _density(draws[item, stage, row.model])
+                        if grid.size:
+                            center = date2num(x)
+                            width = density * 3.9 * days_per_pt
+                            ax.fill_betweenx(grid, center-width, center+width, color=row.colour,
+                                             alpha=.55, lw=.5, zorder=2)
+                        errors = None
+                        top = grid[-1] if grid.size else y
+                    ax.errorbar(x, y, yerr=errors,
                                 fmt="D" if row.basis == "proxy" else "o", ms=4.2,
                                 markerfacecolor="white" if row.estimated else row.colour,
                                 capsize=2, color=row.colour, lw=.9, zorder=4)
-                    top = row.ci_high
                     if not delta and top < row.alpha_past < top + .08:
                         top = row.alpha_past
                     ax.annotate(row.code, (x, top), xytext=(0, 3), textcoords="offset points",
@@ -317,10 +341,10 @@ def agreement_by_cutoff(results, baseline, labels, cutoffs, filenames, destinati
     reference = ([Line2D([], [], color=SLATE, ls="--", label="No difference"),
                   Line2D([], [], color=INK, lw=1.05, label="Natural cubic spline")] if delta else
                  [_past_marker()])
-    fig.legend(handles=[Patch(color=shade, label="Human interviews"),
-                        axes[0, 0].errorbar([], [], yerr=[], fmt="none", ecolor=SLATE,
-                                            capsize=2, label="95% bootstrap CI"),
-                        *reference],
+    uncertainty = (Patch(color=TEAL, alpha=.55, label="Bootstrap density") if draws is not None
+                   else axes[0, 0].errorbar([], [], yerr=[], fmt="none", ecolor=SLATE,
+                                            capsize=2, label="95% bootstrap CI"))
+    fig.legend(handles=[Patch(color=shade, label="Human interviews"), uncertainty, *reference],
                loc="upper center", ncol=4, frameon=False, prop=SMALL)
     fig.text(.53 if delta else .54, .274 if delta else .259, "Knowledge cutoff" if delta else "Knowledge cutoff   (expanded scale for 2026)", ha="center",
              fontproperties=SANS)
@@ -333,18 +357,23 @@ def agreement_by_cutoff(results, baseline, labels, cutoffs, filenames, destinati
         fig.text(x, y, row.code, color=row.colour, fontproperties=BOLD)
         fig.text(x+.022, y, row.label, color=row.colour, fontproperties=SMALL)
         fig.text(x+.292, y, date, ha="right", color=SLATE, fontproperties=SMALL)
-    notes = ["Filled circles show provider or system prompt dates. Open circles show third-party estimates.",
-             "Open diamonds show proxies. Kimi K3.1 Pro’s cutoff could fall on either side of the interviews.",
-             "Nearby points are offset in date order. Shading marks the " + str(len(counts)) + " interview days from transcript filenames."]
-    for i, note in enumerate(notes):
-        fig.text(.045, .074 - .023*i, note, fontproperties=SMALL, color=SLATE)
+    bounds = None
+    if delta:
+        bounds = fig.bbox_inches.frozen()
+        bounds.y0 = (.213 - .026 * (per_column - 1) - .019) * bounds.height
+    else:
+        notes = ["Filled circles show provider or system prompt dates. Open circles show third-party estimates.",
+                 "Open diamonds show proxies. Kimi K3.1 Pro’s cutoff could fall on either side of the interviews.",
+                 "Nearby points are offset in date order. Shading marks the " + str(len(counts)) + " interview days from transcript filenames."]
+        for i, note in enumerate(notes):
+            fig.text(.045, .074 - .023*i, note, fontproperties=SMALL, color=SLATE)
     for fmt in ("pdf", "png"):
-        fig.savefig(destination.with_suffix("." + fmt), dpi=300, facecolor="white")
+        fig.savefig(destination.with_suffix("." + fmt), dpi=300, bbox_inches=bounds, facecolor="white")
     plt.show()
     plt.close(fig)
 
 
-def paired_advantage(data, labels, destination):
+def paired_advantage(data, labels, destination, *, draws=None):
     """Show the within-draw contrasts for both outcomes at chapter width."""
     rows = data.set_index(["item", "stage", "model"], verify_integrity=True)
     y = np.arange(data.model.nunique())
@@ -371,6 +400,13 @@ def paired_advantage(data, labels, destination):
         values = data.loc[data.item == item]
         lo = min(-3.5*step, values.ci_low.min() - .1*step)
         hi = max(1.5*step, values.ci_high.max() + .1*step)
+        if draws is not None:
+            samples = np.concatenate([draws[item, stage, model] for stage, *_ in rounds
+                                      for model in model_order])
+            lo = min(lo, np.nanmin(samples) - .05*step)
+            hi = max(hi, np.nanmax(samples) + .05*step)
+            if item == "vote_today_party":
+                step *= 2
         ticks = np.arange(np.ceil(lo/step), np.floor(hi/step)+1)*step
         ax.set_xlim(lo, hi)
         ax.set_xticks(ticks, [f"{v:+.2f}".replace("-", "−") if v else "0" for v in ticks],
@@ -393,21 +429,32 @@ def paired_advantage(data, labels, destination):
                        lw=.45, clip_on=False, zorder=0)
         for stage, label, offset, colour, marker, fill in rounds:
             estimates = rows.loc[[(item, stage, m) for m in model_order]]
-            ax.hlines(y+offset, estimates.ci_low, estimates.ci_high, color=colour, lw=1.1)
-            for bound in (estimates.ci_low, estimates.ci_high):
-                ax.vlines(bound, y+offset-.06, y+offset+.06, color=colour, lw=.8)
+            if draws is None:
+                ax.hlines(y+offset, estimates.ci_low, estimates.ci_high, color=colour, lw=1.1)
+                for bound in (estimates.ci_low, estimates.ci_high):
+                    ax.vlines(bound, y+offset-.06, y+offset+.06, color=colour, lw=.8)
+            else:
+                for i, model in enumerate(model_order):
+                    grid, density = _density(draws[item, stage, model])
+                    base = i + offset + .13
+                    ax.fill_between(grid, base, base - .32*density, color=colour, alpha=.38, lw=0)
+                    ax.plot(grid, base - .32*density, color=colour, lw=.65)
             ax.plot(estimates.model_minus_past, y+offset, ls="none", marker=marker,
                     ms=4, color=colour, mfc=fill, zorder=3)
     handles = [Line2D([], [], color=c, marker=m, mfc=f, ms=4, lw=1.1, label=label)
                for _, label, _, c, m, f in rounds]
-    handles.append(axes[0].errorbar([], [], xerr=[], fmt="none", ecolor=SLATE,
-                                    capsize=2, label="95% paired bootstrap CI"))
+    if draws is None:
+        handles.append(axes[0].errorbar([], [], xerr=[], fmt="none", ecolor=SLATE,
+                                       capsize=2, label="95% paired bootstrap CI"))
+    else:
+        handles.append(Patch(color=TEAL, alpha=.38, label="Paired bootstrap density"))
     fig.legend(handles=handles, loc="upper center", ncol=3, prop=SANS, frameon=False)
     fig.text(.5, .066, r"Difference in agreement (model $\alpha$ minus past-vote $\alpha$)",
              ha="center", fontproperties=SANS, color=INK)
-    fig.text(.5, .019, "Each panel ranks models by its own post-interview difference. Zero means equal agreement. Scales differ.",
-             ha="center", fontproperties=SMALL, color=SLATE)
+    # Keep a small margin below the axis label without resizing the panels.
+    bounds = fig.bbox_inches.frozen()
+    bounds.y0 = .048 * bounds.height
     for fmt in ("pdf", "png"):
-        fig.savefig(destination.with_suffix("." + fmt), dpi=300, facecolor="white")
+        fig.savefig(destination.with_suffix("." + fmt), dpi=300, bbox_inches=bounds, facecolor="white")
     plt.show()
     plt.close(fig)
