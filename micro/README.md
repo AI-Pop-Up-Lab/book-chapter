@@ -104,11 +104,22 @@ Both surveys use the voter’s **survey language**. The conversation follows the
 
 The figures below come from run `20261220T161313405735Z`. The two questions lead to different conclusions about the same models.
 
-### Did the model choose the same party? · §2.1.1
+### How well did models predict turnout likelihood and party choice compared with past vote? · §2.1.1
 
-**Mistral Large 3** had the highest observed post-interview party agreement (Krippendorff’s α = **0.794**). Repeating the 2025 vote gave **0.785** for the same 141 people. The paired 95% bootstrap interval for the difference includes zero (−0.0002 to 0.0265).
+After the interview, **GPT-5.6 Sol** had the largest observed advantage over past vote for turnout likelihood, and **Grok 4.6** had the largest for party choice. The first figure ranks models by this difference (Post Δα).
 
-For each model and question, we compare both predictions and the 2025 vote benchmark on the same respondents. Sample sizes vary because some predictions are missing or unusable. The curves and violins below show smoothed distributions from 10,000 paired bootstrap samples of respondents. Each distribution is scaled to its own peak.
+| Outcome | Model | Matched respondents | Post-interview α | Past-vote α | Post Δα | Paired 95% bootstrap interval for Δα |
+|---|---|---:|---:|---:|---:|---:|
+| Turnout likelihood | GPT-5.6 Sol | 189 | 0.5370 | 0.4678 | +0.0692 | −0.0712 to +0.1961 |
+| Party choice | Grok 4.6 | 153 | 0.7432 | 0.7282 | +0.0150 | 0.0000 to +0.0381 |
+
+Both intervals include zero, so neither comparison rules out equal agreement with the benchmark.
+
+**Why does Mistral Large 3 appear to lead on party choice?** The second figure shows agreement on each model’s own sample. Missing or unusable predictions mean that the models cover different respondents. Party choice was easier to predict from the 2025 vote among the 141 respondents scored for Mistral Large 3 (past-vote α = 0.7854) than among the 153 scored for Grok 4.6 (0.7282). The black ticks in the figure show these sample-specific benchmarks.
+
+**On the 134 respondents scored for both models, the apparent lead disappears.** Mistral Large 3 and Grok 4.6 each achieved a post-interview α of **0.7889**, compared with **0.7797** for past vote. Comparing their separate samples (0.7939 versus 0.7432) would confound model performance with differences in who was scored.
+
+The curves and violins below show smoothed distributions from 10,000 paired bootstrap samples of respondents. Each distribution is scaled to its own peak.
 
 [![Pre- and post-interview distributions of agreement relative to past vote for turnout likelihood and party choice](docs/survey_alpha_vs_past_vote_densities.png)](docs/survey_alpha_vs_past_vote_densities.pdf)
 
